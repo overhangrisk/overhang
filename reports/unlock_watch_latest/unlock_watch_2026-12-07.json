@@ -1,0 +1,100 @@
+{
+  "payload": {
+    "wk": "Dec 7\u201313",
+    "sub": "Largest scheduled unlocks this week \u00b7 data as of Dec 7, 2026",
+    "lead": "About $53.8M in scheduled unlocks this week. Going to insiders: PUMP.",
+    "rows": [
+      [
+        "Dec 12",
+        "SAT",
+        "M",
+        "56.1M M, to community, investors and others",
+        "~$36.1M",
+        "MIXED"
+      ],
+      [
+        "Dec 11",
+        "FRI",
+        "PUMP",
+        "6.88B PUMP, to team, existing investors",
+        "~$16.1M",
+        "INSIDERS"
+      ],
+      [
+        "Dec 11",
+        "FRI",
+        "APT",
+        "4.54M APT, 0.5% of circulating, to community, foundation",
+        "~$1.61M",
+        "COMMUNITY"
+      ],
+      [
+        "Dec 8",
+        "TUE",
+        "STABLE",
+        "889M STABLE, 4.9% of circulating, to ecosystem, community",
+        "n/a",
+        "COMMUNITY"
+      ]
+    ],
+    "src": "Sources: CryptoTicker, Datawallet, DefiLlama, DefiLlama (11/12/2026 23:14 UTC: 4.167B Team + 2.708B Existing Investors), DefiLlama prices, Tokenomist, Tokentoria. ~ = estimate.<br>Scheduled cliffs only. Not financial advice."
+  },
+  "events": [
+    {
+      "date": "2026-12-12",
+      "symbol": "M",
+      "amount": 56110000.0,
+      "recipients": [
+        "Community",
+        "Investors",
+        "Foundation",
+        "Core Contributors"
+      ],
+      "source": "Tokenomist, CryptoTicker",
+      "coin": "coingecko:memecore",
+      "pct_circ": null,
+      "usd": 36147036.68508827
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "PUMP",
+      "amount": 6875000000.0,
+      "recipients": [
+        "Team",
+        "Existing Investors"
+      ],
+      "source": "DefiLlama (11/12/2026 23:14 UTC: 4.167B Team + 2.708B Existing Investors), Datawallet, Tokentoria",
+      "coin": "coingecko:pump-fun",
+      "usd": 16084557.431250002
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "APT",
+      "amount": 4540000.0,
+      "recipients": [
+        "Community",
+        "Foundation"
+      ],
+      "source": "Datawallet, Tokentoria",
+      "coin": "coingecko:aptos",
+      "pct_circ": 0.5,
+      "usd": 1612531.7552399999
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "STABLE",
+      "amount": 888890000.0,
+      "recipients": [
+        "Ecosystem",
+        "Community"
+      ],
+      "source": "DefiLlama, Tokentoria",
+      "coin": null,
+      "pct_circ": 4.9,
+      "usd": null
+    }
+  ],
+  "issues": [
+    "STABLE: sem pre\u00e7o (coingecko_id TODO), valor em US$ ficou n/a"
+  ]
+}

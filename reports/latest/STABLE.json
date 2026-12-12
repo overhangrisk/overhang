@@ -1,0 +1,173 @@
+{
+  "card": {
+    "symbol": "STABLE",
+    "name": "Stable",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Loans backed by STABLE: No STABLE-backed loans by the issuer found in public sources.",
+    "signals": [
+      {
+        "key": "loans",
+        "name": "Loans backed by STABLE",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No STABLE-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No scheduled unlocks in the next 12 months.",
+        "inputs": {},
+        "sources": [
+          "Stable whitepaper v2.0 (14/08/2026): Universal Lock de 82B STABLE, libera\u00e7\u00e3o a partir de 08/12/2027 (MEXC News, KuCoin)"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No issuer stablecoin and no buyback program.",
+        "inputs": {},
+        "sources": [
+          "project docs"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      }
+    ],
+    "sources_line": "Sources: Stable whitepaper v2.0, CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "treasury: nenhuma carteira do time cadastrada no YAML"
+    ]
+  },
+  "raw": {
+    "symbol": "STABLE",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0136226398,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:stable-2",
+      "fetched_at": "2026-12-12T11:19:50.121370Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 17998900009.699005,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/stable-2",
+      "fetched_at": "2026-12-12T11:19:50.475679Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 0,
+      "items": [],
+      "sources": [
+        "Stable whitepaper v2.0 (14/08/2026): Universal Lock de 82B STABLE, libera\u00e7\u00e3o a partir de 08/12/2027 (MEXC News, KuCoin)"
+      ],
+      "recurring": false,
+      "schedule_end": null,
+      "any_in_12m": false,
+      "configured": true
+    },
+    "v2": {
+      "symbol": "STABLE",
+      "as_of": "2026-12-12",
+      "price": 0.0136226398,
+      "circulating": 17998900009.699005,
+      "volume_avg_usd_30d": 8488173.545496948,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 0.0,
+      "insider_tokens_30d_incl_mixed": 0.0,
+      "notes": [],
+      "days_to_absorb": 0.0,
+      "days_to_absorb_incl_mixed": 0.0,
+      "gross_issuance_tokens_30d": 0,
+      "gross_basis": "same items as the unlocks signal",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.0
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "STABLE",
+    "ov": "UNKNOWN",
+    "sub": "Stable, public data and reporting as of Dec 12, 2026",
+    "lead": "Loans backed by STABLE: No STABLE-backed loans by the issuer found in public sources.",
+    "rows": [
+      [
+        "None",
+        "Loans backed by STABLE",
+        "LOW",
+        "No STABLE-backed loans by the issuer found in public sources."
+      ],
+      [
+        "None",
+        "Unlocks and vesting",
+        "LOW",
+        "No scheduled unlocks in the next 12 months."
+      ],
+      [
+        "None",
+        "Stablecoin and buybacks",
+        "LOW",
+        "No issuer stablecoin and no buyback program."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ]
+    ],
+    "src": "Sources: Stable whitepaper v2.0, CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

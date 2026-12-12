@@ -1,0 +1,77 @@
+name: daily-cards
+on:
+  schedule:
+    - cron: "0 11 * * *"     # todo dia, 11:00 UTC (08:00 em Brasília)
+    - cron: "0 14 * * *"     # reserva, 14:00 UTC (11:00 em Brasília): só roda se a das 11:00 não rodou
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.c.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          today=$(date -u +%F)
+          asof=$(python3 -c "import json;print(json.load(open('reports/latest/board.json')).get('as_of',''))" 2>/dev/null || echo "")
+          if [ "${{ github.event.schedule }}" = "0 14 * * *" ] && [ "$asof" = "$today" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; echo "rodada de hoje já feita"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+  run:
+    needs: check
+    if: needs.check.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest -q
+      - name: Gerar fichas
+        env:
+          HELIUS_API_KEY: ${{ secrets.HELIUS_API_KEY }}
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          COINGECKO_DEMO_KEY: ${{ secrets.COINGECKO_DEMO_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python -m overhang run --tokens all
+      - name: Guardar histórico e última rodada (data/overhang.db, reports/latest)
+        run: |
+          rm -rf reports/latest && mkdir -p reports && cp -r "out/$(date -u +%F)" reports/latest
+          git config user.name "overhang-bot"
+          git config user.email "contact@overhangrisk.com"
+          git add data/overhang.db data/alerts.json reports/latest
+          git diff --cached --quiet || git commit -m "data: snapshot $(date -u +%F)"
+          git pull --rebase -q && git push
+      - name: Publicar o ranking no site (board.json no KV do Cloudflare)
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        if: ${{ env.CF_API_TOKEN != '' }}
+        run: |
+          curl -sf -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/1bac2cb30ba83871656070c30696d336/storage/kv/namespaces/84b1fc6a19354419892884f037b0aba7/values/board" \
+            -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \
+            --data-binary @"out/$(date -u +%F)/board.json" > /dev/null && echo "board publicado"
+          python -m overhang alerts-merged --out out/alerts_merged.json
+          curl -sf -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/1bac2cb30ba83871656070c30696d336/storage/kv/namespaces/84b1fc6a19354419892884f037b0aba7/values/alerts" \
+            -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \
+            --data-binary @out/alerts_merged.json > /dev/null && echo "alertas publicados"
+          if [ -f "out/$(date -u +%F)/unlocks.json" ]; then
+            curl -sf -X PUT \
+              "https://api.cloudflare.com/client/v4/accounts/1bac2cb30ba83871656070c30696d336/storage/kv/namespaces/84b1fc6a19354419892884f037b0aba7/values/unlocks" \
+              -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \
+              --data-binary @"out/$(date -u +%F)/unlocks.json" > /dev/null && echo "calendário publicado"
+          fi
+      - name: Enviar alertas novos ao Telegram (se configurado)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m overhang notify
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cards-${{ github.run_id }}
+          path: out/
+          retention-days: 30

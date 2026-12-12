@@ -1,0 +1,207 @@
+{
+  "card": {
+    "symbol": "MON",
+    "name": "Monad",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 939M MON unlock in the next 30 days to Category Labs Treasury, Investors, Team. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "3.6%",
+        "text": "Of circulating: 939M MON unlock in the next 30 days to Category Labs Treasury, Investors, Team. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 938987543.165115,
+          "circulating": 25932858331.0,
+          "pct": 3.620841
+        },
+        "sources": [
+          "DefiLlama unlocks (monad)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by MON",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No MON-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "MON",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0062166412,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:monad",
+      "fetched_at": "2026-12-12T11:19:15.081904Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 25932858331.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/monad",
+      "fetched_at": "2026-12-12T11:19:15.283063Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 938987543.165115,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 446279209.8317814,
+          "recipients": [
+            "Team"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 410416666.666667,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 82291666.66666663,
+          "recipients": [
+            "Category Labs Treasury"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (monad)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "monad",
+      "all_amount": 938987543.165115
+    },
+    "v2": {
+      "symbol": "MON",
+      "as_of": "2026-12-12",
+      "price": 0.0062166412,
+      "circulating": 25932858331.0,
+      "volume_avg_usd_30d": 32392160.428050447,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 938987543.165115,
+      "insider_tokens_30d_incl_mixed": 938987543.165115,
+      "notes": [],
+      "days_to_absorb": 0.18,
+      "days_to_absorb_incl_mixed": 0.18,
+      "gross_issuance_tokens_30d": 938987543.165115,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 3.621
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "MON",
+    "ov": "UNKNOWN",
+    "sub": "Monad, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 939M MON unlock in the next 30 days to Category Labs Treasury, Investors, Team. Vesting runs to 2027.",
+    "rows": [
+      [
+        "3.6%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 939M MON unlock in the next 30 days to Category Labs Treasury, Investors, Team. Vesting runs to 2027."
+      ],
+      [
+        "None",
+        "Loans backed by MON",
+        "LOW",
+        "No MON-backed loans by the issuer found in public sources."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

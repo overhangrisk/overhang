@@ -1,0 +1,26 @@
+symbol: WLD
+name: Worldcoin
+chain: ethereum
+coingecko_id: worldcoin-wld
+defillama_slug: worldcoin
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 04/12/2026 na ampliação da cobertura: valor
+  de mercado acima de US$ 50 mi e ao menos 3% do circulante a liberar em 12 meses). Não conferido com os documentos do projeto;
+  empréstimos e stablecoin/recompras ainda não pesquisados. Carteira do time: World Assets cold wallet (tag pública do Etherscan,
+  04/12/2026). Os contratos sem rótulo entre os maiores (1,75B e 2x 875M WLD) não foram atribuídos.'
+token_address: '0x163f8c2467924be0ae7b5347228cabf260318753'
+decimals: 18
+treasury_wallets:
+- address: '0x59a0f98345f54bab245a043488ece7fcecd7b596'
+  label: World Assets, Ltd. cold wallets
+  attribution_source: 'Etherscan public name tag ''World: World Assets, Ltd. Cold Wallets'' (top holders, 04/12/2026: 1,183,211,976
+    WLD)'
+  source_short: Etherscan
+wallet_coverage: partial

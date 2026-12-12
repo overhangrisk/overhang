@@ -1,0 +1,56 @@
+[
+  {
+    "id": "live:TRUMP:move:3Wipkf1zmYNUsj61D9ztySymLvsLEWe1HYkkvnu18vNUaUR5UyDnTRYmGsyMQ9cLpeHtwUD17n4vMCdg4Um4DVUd",
+    "date": "2026-12-11",
+    "time": "2026-12-11T16:03:22+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "3Wipkf1zmYNUsj61D9ztySymLvsLEWe1HYkkvnu18vNUaUR5UyDnTRYmGsyMQ9cLpeHtwUD17n4vMCdg4Um4DVUd",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.19% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:4brEWoNReFUvSK3Vr2d4YiqKT2kNuDSkCkNcqm8pM8F9AyxnfniRYR2GKinc2Z2hbPpAJsostPEc54tPyHkyTz83",
+    "date": "2026-12-10",
+    "time": "2026-12-10T20:38:23+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "4brEWoNReFUvSK3Vr2d4YiqKT2kNuDSkCkNcqm8pM8F9AyxnfniRYR2GKinc2Z2hbPpAJsostPEc54tPyHkyTz83",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.29% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:5m9dAQZHxVxMdRjA65AHiK5QarwAaZnejYLqB1PxrirbzDc75kTrZ849WbrzE9MmCrAT4pe2519Cgi6gE8jyiLc9",
+    "date": "2026-12-06",
+    "time": "2026-12-06T21:59:36+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "5m9dAQZHxVxMdRjA65AHiK5QarwAaZnejYLqB1PxrirbzDc75kTrZ849WbrzE9MmCrAT4pe2519Cgi6gE8jyiLc9",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.40% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-05:0",
+    "date": "2026-12-05",
+    "time": "2026-12-05T03:42+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.007929 is at or below the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-04:10",
+    "date": "2026-12-04",
+    "time": "2026-12-04T22:04+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.009338 is within 10% of the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-04:25",
+    "date": "2026-12-04",
+    "time": "2026-12-04T13:47+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.01011 is within 25% of the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  }
+]

@@ -1,0 +1,200 @@
+{
+  "card": {
+    "symbol": "PENGU",
+    "name": "Pudgy Penguins",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 713M PENGU unlock in the next 30 days to Company, Current & Future Team. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "1.1%",
+        "text": "Of circulating: 713M PENGU unlock in the next 30 days to Company, Current & Future Team. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 712586517.450242,
+          "circulating": 62860396090.0,
+          "pct": 1.133602
+        },
+        "sources": [
+          "DefiLlama unlocks (pudgy-penguins)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by PENGU",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "PENGU",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.00320726714,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:pudgy-penguins",
+      "fetched_at": "2026-12-12T11:19:25.512039Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 62860396090.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+      "fetched_at": "2026-12-12T11:19:25.832653Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 712586517.450242,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 433198087.794199,
+          "recipients": [
+            "Current & Future Team"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 279388429.65604305,
+          "recipients": [
+            "Company"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (pudgy-penguins)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "pudgy-penguins",
+      "all_amount": 712586517.450242
+    },
+    "v2": {
+      "symbol": "PENGU",
+      "as_of": "2026-12-12",
+      "price": 0.00320726714,
+      "circulating": 62860396090.0,
+      "volume_avg_usd_30d": 59404571.679882094,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 712586517.450242,
+      "insider_tokens_30d_incl_mixed": 712586517.450242,
+      "notes": [],
+      "days_to_absorb": 0.038,
+      "days_to_absorb_incl_mixed": 0.038,
+      "gross_issuance_tokens_30d": 712586517.450242,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 1.134
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "PENGU",
+    "ov": "UNKNOWN",
+    "sub": "Pudgy Penguins, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 713M PENGU unlock in the next 30 days to Company, Current & Future Team. Vesting runs to 2027.",
+    "rows": [
+      [
+        "1.1%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 713M PENGU unlock in the next 30 days to Company, Current & Future Team. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by PENGU",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

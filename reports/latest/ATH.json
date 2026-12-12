@@ -1,0 +1,208 @@
+{
+  "card": {
+    "symbol": "ATH",
+    "name": "Aethir",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 428M ATH unlock in the next 30 days to Advisors, Investors, Team. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "2.1%",
+        "text": "Of circulating: 428M ATH unlock in the next 30 days to Advisors, Investors, Team. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 428345949.7101474,
+          "circulating": 20128764593.0,
+          "pct": 2.128029
+        },
+        "sources": [
+          "DefiLlama unlocks (aethir)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by ATH",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "ATH",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0026385744,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:aethir",
+      "fetched_at": "2026-12-12T11:18:21.184688Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 20128764593.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/aethir",
+      "fetched_at": "2026-12-12T11:18:21.305026Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 428345949.7101474,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 198361526.0878086,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 86244141.7773056,
+          "recipients": [
+            "Advisors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 143740281.84503317,
+          "recipients": [
+            "Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (aethir)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "aethir",
+      "all_amount": 815786488.9391971
+    },
+    "v2": {
+      "symbol": "ATH",
+      "as_of": "2026-12-12",
+      "price": 0.0026385744,
+      "circulating": 20128764593.0,
+      "volume_avg_usd_30d": 6092049.028670745,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 428345949.7101474,
+      "insider_tokens_30d_incl_mixed": 428345949.7101474,
+      "notes": [],
+      "days_to_absorb": 0.186,
+      "days_to_absorb_incl_mixed": 0.186,
+      "gross_issuance_tokens_30d": 815786488.9391971,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 4.053
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "ATH",
+    "ov": "UNKNOWN",
+    "sub": "Aethir, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 428M ATH unlock in the next 30 days to Advisors, Investors, Team. Vesting runs to 2027.",
+    "rows": [
+      [
+        "2.1%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 428M ATH unlock in the next 30 days to Advisors, Investors, Team. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by ATH",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

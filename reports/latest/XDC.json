@@ -1,0 +1,192 @@
+{
+  "card": {
+    "symbol": "XDC",
+    "name": "XDC Network",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 441M XDC unlock in the next 30 days to Founders and Team.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "2.2%",
+        "text": "Of circulating: 441M XDC unlock in the next 30 days to Founders and Team.",
+        "inputs": {
+          "amount_30d": 441176470.0,
+          "circulating": 19946688440.0,
+          "pct": 2.211778
+        },
+        "sources": [
+          "DefiLlama unlocks (xdc-network)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by XDC",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "XDC",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0239770454,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:xdce-crowd-sale",
+      "fetched_at": "2026-12-12T11:20:27.986202Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 19946688440.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/xdce-crowd-sale",
+      "fetched_at": "2026-12-12T11:20:28.354660Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 441176470.0,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 441176470.0,
+          "recipients": [
+            "Founders and Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (xdc-network)"
+      ],
+      "recurring": false,
+      "schedule_end": "2027-01-02",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "xdce-crowd-sale",
+      "all_amount": 841176470.0
+    },
+    "v2": {
+      "symbol": "XDC",
+      "as_of": "2026-12-12",
+      "price": 0.0239770454,
+      "circulating": 19946688440.0,
+      "volume_avg_usd_30d": 10158188.352929464,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 441176470.0,
+      "insider_tokens_30d_incl_mixed": 441176470.0,
+      "notes": [],
+      "days_to_absorb": 1.041,
+      "days_to_absorb_incl_mixed": 1.041,
+      "gross_issuance_tokens_30d": 841176470.0,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 4.217
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "XDC",
+    "ov": "UNKNOWN",
+    "sub": "XDC Network, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 441M XDC unlock in the next 30 days to Founders and Team.",
+    "rows": [
+      [
+        "2.2%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 441M XDC unlock in the next 30 days to Founders and Team."
+      ],
+      [
+        "n/a",
+        "Loans backed by XDC",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

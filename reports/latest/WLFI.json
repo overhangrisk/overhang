@@ -1,0 +1,190 @@
+{
+  "card": {
+    "symbol": "WLFI",
+    "name": "World Liberty Financial",
+    "as_of": "2026-12-12",
+    "overall": "HIGH",
+    "lead": "WLF repaid its own WLFI-backed debt. The risk moved to a related company.",
+    "signals": [
+      {
+        "key": "loans",
+        "name": "Loans backed by WLFI",
+        "level": "HIGH",
+        "headline": "$31M",
+        "text": "Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28\u201329.",
+        "inputs": {
+          "positions": []
+        },
+        "sources": [
+          "Citation Needed (Molly White), The Block"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "HIGH",
+        "headline": "$20M",
+        "text": "$20M of crypto sold at a loss Nov 27\u201328. 4.99B WLFI back in the main multisig Dec 1.",
+        "inputs": {},
+        "sources": [
+          "TokenPost, Decrypt",
+          "Etherscan"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "MEDIUM",
+        "headline": "$1.00",
+        "text": "Low of $0.94 on Nov 28, now near $1. Supply down ~14% since Nov 23.",
+        "inputs": {
+          "supply_drop_pct": null
+        },
+        "sources": [
+          "DefiLlama price",
+          "DefiLlama, KuCoin News"
+        ],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable: sem hist\u00f3rico de oferta de 30 dias"
+        ]
+      },
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No scheduled unlocks in the next 12 months.",
+        "inputs": {},
+        "sources": [
+          "WLF docs: opt-in vesting with a 2-year cliff (ficha #1)"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      }
+    ],
+    "sources_line": "Sources: Citation Needed, Decrypt, DefiLlama, Etherscan, KuCoin News, The Block, TokenPost, WLF docs, CoinGecko.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "ALERTA: empr\u00e9stimo (Still owed by AI Financial, chaired by W...): pre\u00e7o 0.0065 est\u00e1 -24% acima da liquida\u00e7\u00e3o em 0.0086 (Citation Needed (Molly White), The Block)",
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje",
+      "stable: sem hist\u00f3rico de oferta de 30 dias"
+    ]
+  },
+  "raw": {
+    "symbol": "WLFI",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.00650948298,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:world-liberty-financial",
+      "fetched_at": "2026-12-12T11:20:25.427576Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 26673090454.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+      "fetched_at": "2026-12-12T11:20:25.571973Z",
+      "estimate": false,
+      "note": null
+    },
+    "loan_watch": [
+      {
+        "text": "Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28\u201329.",
+        "gap_pct": -24.31,
+        "price": 0.00650948298,
+        "liquidation_price": 0.0086,
+        "source": "Citation Needed (Molly White), The Block"
+      }
+    ],
+    "wallets": {
+      "holdings_now": 17629158289.412376,
+      "holdings_30d_ago": 12620954712.407986,
+      "holdings_30d_ago_source": "reconstructed from 30 days of wallet transfers",
+      "exchange_outflow_30d": 0.0,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": 0.9988751250000001,
+      "supply_now": 2075791835.0317955,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 0,
+      "items": [],
+      "sources": [
+        "WLF docs: opt-in vesting with a 2-year cliff (ficha #1)"
+      ],
+      "recurring": false,
+      "schedule_end": null,
+      "any_in_12m": false,
+      "configured": true
+    },
+    "v2": {
+      "symbol": "WLFI",
+      "as_of": "2026-12-12",
+      "price": 0.00650948298,
+      "circulating": 26673090454.0,
+      "volume_avg_usd_30d": 75269192.84127156,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 0.0,
+      "insider_tokens_30d_incl_mixed": 0.0,
+      "notes": [],
+      "days_to_absorb": 0.0,
+      "days_to_absorb_incl_mixed": 0.0,
+      "gross_issuance_tokens_30d": 0,
+      "gross_basis": "same items as the unlocks signal",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.0
+    }
+  },
+  "payload": {
+    "no": "#1",
+    "tk": "WLFI",
+    "ov": "HIGH",
+    "sub": "World Liberty Financial, public data and reporting as of Dec 12, 2026",
+    "lead": "WLF repaid its own WLFI-backed debt. The risk moved to a related company.",
+    "rows": [
+      [
+        "$31M",
+        "Loans backed by WLFI",
+        "HIGH",
+        "Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28\u201329."
+      ],
+      [
+        "$20M",
+        "Treasury and team wallets",
+        "HIGH",
+        "$20M of crypto sold at a loss Nov 27\u201328. 4.99B WLFI back in the main multisig Dec 1."
+      ],
+      [
+        "$1.00",
+        "Stablecoin and buybacks",
+        "MEDIUM",
+        "Low of $0.94 on Nov 28, now near $1. Supply down ~14% since Nov 23."
+      ],
+      [
+        "None",
+        "Unlocks and vesting",
+        "LOW",
+        "No scheduled unlocks in the next 12 months."
+      ]
+    ],
+    "src": "Sources: Citation Needed, Decrypt, DefiLlama, Etherscan, KuCoin News, The Block, TokenPost, WLF docs, CoinGecko.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

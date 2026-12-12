@@ -1,0 +1,49 @@
+symbol: ENA
+name: Ethena
+lead: Team tokens keep vesting. Buybacks are approved but stay off until USDe reaches $7.5B.
+wallet_coverage: partial
+buyback_note: Buybacks stay off until USDe hits $7.5B.
+chain: ethereum
+coingecko_id: ethena
+defillama_slug: ethena
+team_wallets:
+- address: '0x631eE55b8Ecd7Afb53ec30211a082691a4Cbe3ae'
+  label: Ethena Labs-linked wallet
+  attribution_source: Lookonchain (X, 02/12/2025) via Blockchain.News; Arkham
+  source_short: Lookonchain, Arkham
+exchange_addresses:
+- address: '0x28C6c06298d514Db089934071355E5743bf21d60'
+  label: Binance 14
+  attribution_source: Etherscan name tag 'Binance 14'
+- address: '0x2910543Af39abA0Cd09dBb2D50200b3E800A63D2'
+  label: Kraken 1
+  attribution_source: Etherscan name tag 'Kraken 1'
+- address: '0x71660c4005BA85c37ccec55d0C4493E66Fe775d3'
+  label: Coinbase 1
+  attribution_source: Etherscan name tag 'Coinbase 1'
+- address: '0x6cC5F688a315f3dC28A7781717a9A798a59fDA7b'
+  label: OKX
+  attribution_source: Etherscan name tag 'OKX'
+- address: '0xF977814e90dA44bFA03b6295A0616a897441aceC'
+  label: 'Binance: Cold Wallet 20'
+  attribution_source: 'Etherscan name tag ''Binance: Cold Wallet 20'''
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks pelo DefiLlama, só a série Team: os investidores tiveram a liberação final antecipada para 05/10/2026
+  (Ethena Foundation, ago/2026; Tokenomist, Crowdfund Insider), mas o dataset do DefiLlama ainda mostra parcelas
+  mensais de investidores depois disso. Empréstimos: nenhum empréstimo da Ethena com ENA como garantia encontrado
+  (busca em 02/12/2026; a StablecoinX guarda ~3B ENA sem dívida reportada). Stablecoin do emissor: USDe (DefiLlama,
+  gecko ethena-usde). Recompras: fee switch aprovado, mas só começa quando o USDe passar de US$7,5B (~US$4,8B em
+  02/12/2026), por isso has_buyback fica false. Carteira do time: só a 0x631e tem atribuição pública (Lookonchain/Arkham).
+  Os maiores holders no Etherscan (0xfa84, 0x2146, 0xB805...) não têm rótulo público; não entram sem fonte.'
+defillama_labels:
+- Team
+unreviewed: []
+stablecoin:
+  symbol: USDe
+  chain: ethereum
+  gecko_id: ethena-usde
+  decimals: 18
+token_address: '0x57e114B691Db790C35207b2e685D4A43181e6061'
+decimals: 18

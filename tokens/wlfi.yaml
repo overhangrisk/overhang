@@ -1,0 +1,57 @@
+symbol: WLFI
+name: World Liberty Financial
+card_no: "#1"
+card_url: "/wlfi"
+card_published: 2026-12-02
+lead: "WLF repaid its own WLFI-backed debt. The risk moved to a related company."
+chain: ethereum
+token_address: "0xdA5e1988097297dCdc1f90D4dFE7909e847CBeF6"   # fonte: World Liberty Financial via Cointelegraph; Chainlink CCIP docs
+decimals: 18
+coingecko_id: world-liberty-financial
+team_wallets:
+  - address: "0x5be9a4959308A0D0c7bC0870E319314d8D957dBB"
+    label: "World Liberty: Multisig"
+    attribution_source: "Etherscan name tag 'World Liberty: Multisig' (Safe, ENS wlfi.eth interage com ela)"
+    source_short: "Etherscan"
+treasury_wallets: []
+exchange_addresses:
+  - address: "0x28C6c06298d514Db089934071355E5743bf21d60"
+    label: "Binance 14"
+    attribution_source: "Etherscan name tag 'Binance 14'"
+  - address: "0x2910543Af39abA0Cd09dBb2D50200b3E800A63D2"
+    label: "Kraken 1"
+    attribution_source: "Etherscan name tag 'Kraken 1'"
+  - address: "0x71660c4005BA85c37ccec55d0C4493E66Fe775d3"
+    label: "Coinbase 1"
+    attribution_source: "Etherscan name tag 'Coinbase 1'"
+  - address: "0x6cC5F688a315f3dC28A7781717a9A798a59fDA7b"
+    label: "OKX"
+    attribution_source: "Etherscan name tag 'OKX'"
+no_unlocks_until: 2028-01-01
+no_unlocks_source: "WLF docs: opt-in vesting with a 2-year cliff (ficha #1)"
+manual_events:
+  - date: 2026-11-29
+    kind: loan_liquidation_risk
+    amount_usd: 31000000
+    text: "Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29."
+    source: "Citation Needed (Molly White), The Block"
+    # Citation Needed (01/12/2026): ~US$28M USD1 + ~US$3M USDC contra 6,15B WLFIcx; health factor 1,58;
+    # liquidável se WLFI cair a ~US$0,0086. WLF quitou a própria dívida em 01/12; a da AI Financial segue aberta (Cryptopolitan, 02/12).
+    liquidation_price: 0.0086
+    watch_address: "0xdc388af5d78f49a4bfe5cd9af4e4a25105c00d4e"   # carteira Concrete/AI Financial (Citation Needed)
+  - date: 2026-11-28
+    kind: confirmed_sale
+    amount_usd: 20000000
+    text: "$20M of crypto sold at a loss Nov 27–28. 4.99B WLFI back in the main multisig Dec 1."
+    source: "TokenPost, Decrypt"
+  - date: 2026-11-28
+    kind: depeg
+    text: "Low of $0.94 on Nov 28, now near $1. Supply down ~14% since Nov 23."
+    source: "DefiLlama, KuCoin News"
+stablecoin:
+  symbol: USD1
+  chain: ethereum
+  address: "0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d"   # mesmo endereço em ETH e BSC (CoinDesk, DIA)
+  decimals: 18
+has_buyback: false
+notes: "Fatos manuais vêm da ficha #1 (02/12/2026). Revisar a cada atualização."

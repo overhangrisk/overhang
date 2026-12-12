@@ -1,0 +1,4 @@
+# Contribuições da comunidade (programa de pontos). Uma entrada por envio decidido.
+# status: approved | rejected · points: opcional (padrão pela tabela em overhang/contrib.py)
+# Pontos não têm valor monetário e não há promessa de conversão em token.
+contributions: []

@@ -1,0 +1,202 @@
+{
+  "card": {
+    "symbol": "M",
+    "name": "MemeCore",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 20.1M M unlock in the next 30 days to Investors, Team. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "0.9%",
+        "text": "Of circulating: 20.1M M unlock in the next 30 days to Investors, Team. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 20138888.888888896,
+          "circulating": 2308000057.021669,
+          "pct": 0.872569
+        },
+        "sources": [
+          "DefiLlama unlocks (memecore)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by M",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No M-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "9.31M",
+        "text": "Not enough history yet to compare 30-day moves.",
+        "inputs": {},
+        "sources": [
+          "ZachXBT"
+        ],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: sem hist\u00f3rico de 30 dias (insufficient history)"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama, ZachXBT, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "nenhum endere\u00e7o de corretora cadastrado: dep\u00f3sitos em corretora n\u00e3o s\u00e3o detectados",
+      "hist\u00f3rico de transfer\u00eancias incompleto: saldo de 30 dias atr\u00e1s n\u00e3o reconstru\u00eddo",
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "treasury: sem hist\u00f3rico de 30 dias (insufficient history)",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "M",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.5382409203657462,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:memecore",
+      "fetched_at": "2026-12-12T11:19:08.744549Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 2308000057.021669,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/memecore",
+      "fetched_at": "2026-12-12T11:19:08.976746Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 9305844.292811353,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 20138888.888888896,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 12500000.0,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 7638888.8888888955,
+          "recipients": [
+            "Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (memecore)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-03",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "memecore",
+      "all_amount": 56111111.111111134
+    },
+    "v2": {
+      "symbol": "M",
+      "as_of": "2026-12-12",
+      "price": 0.5382409203657462,
+      "circulating": 2308000057.021669,
+      "volume_avg_usd_30d": 1651740.782602906,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 20138888.888888896,
+      "insider_tokens_30d_incl_mixed": 20138888.888888896,
+      "notes": [],
+      "days_to_absorb": 6.563,
+      "days_to_absorb_incl_mixed": 6.563,
+      "gross_issuance_tokens_30d": 56111111.111111134,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 2.431
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "M",
+    "ov": "UNKNOWN",
+    "sub": "MemeCore, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 20.1M M unlock in the next 30 days to Investors, Team. Vesting runs to 2027.",
+    "rows": [
+      [
+        "0.9%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 20.1M M unlock in the next 30 days to Investors, Team. Vesting runs to 2027."
+      ],
+      [
+        "None",
+        "Loans backed by M",
+        "LOW",
+        "No M-backed loans by the issuer found in public sources."
+      ],
+      [
+        "9.31M",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Not enough history yet to compare 30-day moves."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama, ZachXBT, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

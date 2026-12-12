@@ -1,0 +1,191 @@
+{
+  "card": {
+    "symbol": "PUMP",
+    "name": "Pump.fun",
+    "as_of": "2026-12-12",
+    "overall": "MEDIUM",
+    "lead": "A team and investor unlock lands Dec 11. The buybacks that absorb it fell 42% in November.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "2.0%",
+        "text": "Of circulating: 6.88B PUMP unlock in the next 30 days to Existing Investors, Team.",
+        "inputs": {
+          "amount_30d": 6875000000.0,
+          "circulating": 349564282347.3994,
+          "pct": 1.966734
+        },
+        "sources": [
+          "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "MEDIUM",
+        "headline": "$16.7M",
+        "text": "No project stablecoin. Bought back in November, vs $29M the month before.",
+        "inputs": {
+          "supply_drop_pct": null
+        },
+        "sources": [
+          "DefiLlama, TokenPost",
+          "DefiLlama, TokenPost"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by PUMP",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No PUMP-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "LOW",
+        "headline": "238B",
+        "text": "No notable moves from tracked team wallets in 30 days.",
+        "inputs": {},
+        "sources": [
+          "onchain",
+          "Lookonchain",
+          "Solscan"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, conferido em 04/12/2026, DefiLlama, dia pelo modelo do DefiLlama, a confirmar, Lookonchain, Solscan, TokenPost, Helius.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje"
+    ]
+  },
+  "raw": {
+    "symbol": "PUMP",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.00233174018,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:pump-fun",
+      "fetched_at": "2026-12-12T11:19:30.871908Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 349564282347.3994,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/pump-fun",
+      "fetched_at": "2026-12-12T11:19:31.008613Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 238061858192.10422,
+      "holdings_30d_ago": 238061858192.10422,
+      "holdings_30d_ago_source": "reconstructed from 30 days of wallet transfers",
+      "exchange_outflow_30d": 0.0,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 6875000000.0,
+      "items": [
+        {
+          "date": "2027-01-11",
+          "amount": 6875000000.0,
+          "recipients": [
+            "Team",
+            "Existing Investors"
+          ],
+          "type": "cliff"
+        }
+      ],
+      "sources": [
+        "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+      ],
+      "recurring": false,
+      "schedule_end": "2027-06-12",
+      "any_in_12m": true,
+      "configured": true
+    },
+    "v2": {
+      "symbol": "PUMP",
+      "as_of": "2026-12-12",
+      "price": 0.00233174018,
+      "circulating": 349564282347.3994,
+      "volume_avg_usd_30d": 95625195.01680487,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 6875000000.0,
+      "insider_tokens_30d_incl_mixed": 6875000000.0,
+      "notes": [],
+      "days_to_absorb": 0.168,
+      "days_to_absorb_incl_mixed": 0.168,
+      "gross_issuance_tokens_30d": 6875000000.0,
+      "gross_basis": "same items as the unlocks signal",
+      "buyback_tokens_30d": 7162032950.000459,
+      "net_issuance_pct": -0.082
+    }
+  },
+  "payload": {
+    "no": "#2",
+    "tk": "PUMP",
+    "ov": "MEDIUM",
+    "sub": "Pump.fun, public data and reporting as of Dec 12, 2026",
+    "lead": "A team and investor unlock lands Dec 11. The buybacks that absorb it fell 42% in November.",
+    "rows": [
+      [
+        "2.0%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 6.88B PUMP unlock in the next 30 days to Existing Investors, Team."
+      ],
+      [
+        "$16.7M",
+        "Stablecoin and buybacks",
+        "MEDIUM",
+        "No project stablecoin. Bought back in November, vs $29M the month before."
+      ],
+      [
+        "None",
+        "Loans backed by PUMP",
+        "LOW",
+        "No PUMP-backed loans by the issuer found in public sources."
+      ],
+      [
+        "238B",
+        "Treasury and team wallets",
+        "LOW",
+        "No notable moves from tracked team wallets in 30 days."
+      ]
+    ],
+    "src": "Sources: CoinGecko, conferido em 04/12/2026, DefiLlama, dia pelo modelo do DefiLlama, a confirmar, Lookonchain, Solscan, TokenPost, Helius.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "card": {
+    "symbol": "SOSO",
+    "name": "SoSoValue",
+    "as_of": "2026-12-12",
+    "overall": "HIGH",
+    "lead": "Unlocks and vesting: Of circulating: 19M SOSO unlock in the next 30 days to Core Contributors, Investors, Partners. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "HIGH",
+        "headline": "5.2%",
+        "text": "Of circulating: 19M SOSO unlock in the next 30 days to Core Contributors, Investors, Partners. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 19023722.627737094,
+          "circulating": 367168214.0,
+          "pct": 5.181201
+        },
+        "sources": [
+          "DefiLlama unlocks (sosovalue)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by SOSO",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token",
+      "linha 1: texto longo demais (4 linhas)"
+    ]
+  },
+  "raw": {
+    "symbol": "SOSO",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.26625614400000003,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:sosovalue",
+      "fetched_at": "2026-12-12T11:19:47.954735Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 367168214.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/sosovalue",
+      "fetched_at": "2026-12-12T11:19:48.068763Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 19023722.627737094,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 9032846.715328395,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 9032846.715328395,
+          "recipients": [
+            "Core Contributors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 958029.197080303,
+          "recipients": [
+            "Partners"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (sosovalue)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "sosovalue",
+      "all_amount": 20576296.55982921
+    },
+    "v2": {
+      "symbol": "SOSO",
+      "as_of": "2026-12-12",
+      "price": 0.26625614400000003,
+      "circulating": 367168214.0,
+      "volume_avg_usd_30d": 4058695.12734968,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 19023722.627737094,
+      "insider_tokens_30d_incl_mixed": 19023722.627737094,
+      "notes": [],
+      "days_to_absorb": 1.248,
+      "days_to_absorb_incl_mixed": 1.248,
+      "gross_issuance_tokens_30d": 20576296.55982921,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 5.604
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "SOSO",
+    "ov": "HIGH",
+    "sub": "SoSoValue, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 19M SOSO unlock in the next 30 days to Core Contributors, Investors, Partners. Vesting runs to 2027.",
+    "rows": [
+      [
+        "5.2%",
+        "Unlocks and vesting",
+        "HIGH",
+        "Of circulating: 19M SOSO unlock in the next 30 days to Core Contributors, Investors, Partners. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by SOSO",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

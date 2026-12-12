@@ -1,0 +1,200 @@
+{
+  "card": {
+    "symbol": "PLUME",
+    "name": "Plume",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 113M PLUME unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "1.6%",
+        "text": "Of circulating: 113M PLUME unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 112735978.11217594,
+          "circulating": 7030374396.0,
+          "pct": 1.603556
+        },
+        "sources": [
+          "DefiLlama unlocks (plume-mainnet)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by PLUME",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "PLUME",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.00813080328,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:plume",
+      "fetched_at": "2026-12-12T11:19:28.262792Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 7030374396.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/plume",
+      "fetched_at": "2026-12-12T11:19:28.378419Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 112735978.11217594,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 54993160.054718494,
+          "recipients": [
+            "Core Contributors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 57742818.05745745,
+          "recipients": [
+            "Early Backers"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (plume-mainnet)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "plume",
+      "all_amount": 209086343.07567763
+    },
+    "v2": {
+      "symbol": "PLUME",
+      "as_of": "2026-12-12",
+      "price": 0.00813080328,
+      "circulating": 7030374396.0,
+      "volume_avg_usd_30d": 8500468.760853196,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 112735978.11217594,
+      "insider_tokens_30d_incl_mixed": 112735978.11217594,
+      "notes": [],
+      "days_to_absorb": 0.108,
+      "days_to_absorb_incl_mixed": 0.108,
+      "gross_issuance_tokens_30d": 209086343.07567763,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 2.974
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "PLUME",
+    "ov": "UNKNOWN",
+    "sub": "Plume, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 113M PLUME unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027.",
+    "rows": [
+      [
+        "1.6%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 113M PLUME unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by PLUME",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

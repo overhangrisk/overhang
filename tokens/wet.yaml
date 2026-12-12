@@ -1,0 +1,56 @@
+symbol: WET
+name: HumidiFi
+lead: "A Foundation and Labs unlock worth 62% of the float is scheduled; the vesting pools were still full on Dec 5."
+chain: solana
+coingecko_id: humidifi
+unlock_window:
+  from_date: 2026-12-03
+  to_date: 2026-12-09
+  note: Dec 3 to 9, date unconfirmed
+  source: 'DefiLlama marca 03/12/2026 05:48 UTC; RootData, Tokenomist, CoinGecko e KuCoin marcam 09/12/2026 (RootData: 14h de Pequim); sem documento oficial do HumidiFi; conferido em 03/12/2026'
+defillama_slug: humidifi
+team_wallets: []
+exchange_addresses:
+- address: FWznbcNXWQuHTawe9RxvQ2LdCENssh12dsznf4RiouN5
+  label: Kraken hot wallet
+  attribution_source: Solscan public label 'Kraken Hot Wallet'
+- address: 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9
+  label: Binance 2
+  attribution_source: Solscan public label 'Binance 2'
+- address: 5VCwKtCXgCJ6kit5FybXjvriW3xELsFDhYrPSqtJNmcD
+  label: OKX hot wallet
+  attribution_source: Solscan public label 'OKX Hot Wallet'
+- address: H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS
+  label: Coinbase 1
+  attribution_source: Solscan public label 'Coinbase 1'
+vesting_pools:
+- address: BtZ8jPfdN8mVmok3x55He1CMwdS1xWpXBTMTigsjVH3Q
+  label: HumidiFi Foundation vesting pool
+  attribution_source: "Solscan public label 'HumidiFi Foundation Vesting Pool' (Jupiter Lock), 320M WET on 06/12/2026"
+- address: AsEVCx4KEKcYvSHz129GhZ7xPAfsuKAWzkTTPzyZZ4uy
+  label: HumidiFi Labs vesting pool
+  attribution_source: "Solscan public label 'HumidiFi Labs Vesting Pool' (Jupiter Lock), 250M WET on 06/12/2026"
+- address: 7w7tTB1hAYvrDkLGjRJ1wYFVkdWv1y4GmG2wo7kXpXyz
+  label: HumidiFi Ecosystem vesting pool
+  attribution_source: "Solscan public label 'HumidiFi Ecosystem Vesting Pool' (Jupiter Lock), 200M WET on 05/12/2026"
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks pelo DefiLlama (Labs, Foundation). A data da tranche de dez/2026 varia entre fontes: DefiLlama 03/12,
+  Coinlaunch 05/12, RootData 09/12 (192,5M WET no total, 142,5M para Foundation e Labs); conferir antes de qualquer
+  card. Empréstimos: nenhum encontrado (busca em 02/12/2026). Stablecoin: não tem; recompras: nenhum programa encontrado
+  (RootData mostra US$0 em buyback). Carteiras: em 04/12/2026 o Solscan mostra três pools de vesting travados (donos BtZ8jPfdN8mVmok3x55He1CMwdS1xWpXBTMTigsjVH3Q Foundation 320M, AsEVCx4KEKcYvSHz129GhZ7xPAfsuKAWzkTTPzyZZ4uy Labs 250M, 7w7tTB1hAYvrDkLGjRJ1wYFVkdWv1y4GmG2wo7kXpXyz Ecosystem 200M); os endereços antigos do Coinranking eram as contas de token desses pools, por isso o saldo dava zero. Pools ainda cheios em 04/12 indicam que a tranche de dezembro não saiu em 03/12. Labs liberado: carteira não identificada (cobertura parcial).'
+unreviewed: []
+token_address: WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U
+decimals: 6
+treasury_wallets:
+- address: A8t1fdhaftyUZ1iBxCGJ681SE79Atzuxnk9t4bKzxznj
+  label: HumidiFi Foundation Recipient
+  attribution_source: "Solscan public label 'HumidiFi Foundation: Recepient' (top holders, 04/12/2026: 59,249,986 WET)"
+  source_short: "Solscan"
+- address: D1wR5USu7qsDe5vGWcDXZgEznxLvGu4E8R53EPKUAkBq
+  label: Zero Position (BVI) Limited Squads vault
+  attribution_source: "Solscan public label 'Squad Vault Zero Position (BVI) Limited' (top holders, 04/12/2026: 21,873,980 WET)"
+  source_short: "Solscan"
+team_holdings_unlocked: true
+wallet_coverage: partial

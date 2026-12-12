@@ -1,0 +1,181 @@
+{
+  "card": {
+    "symbol": "WET",
+    "name": "HumidiFi",
+    "as_of": "2026-12-12",
+    "overall": "MEDIUM",
+    "lead": "A Foundation and Labs unlock worth 62% of the float is scheduled; the vesting pools were still full on Dec 5.",
+    "signals": [
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "MEDIUM",
+        "headline": "81.1M",
+        "text": "Held by tracked team wallets, 35.3% of circulating. No lock found. Coverage is partial: 2 tracked wallets.",
+        "inputs": {},
+        "sources": [
+          "onchain balances",
+          "Solscan"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by WET",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No WET-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "LOW",
+        "headline": "0.0%",
+        "text": "Of circulating: 0 WET unlock in the next 30 days to recipients not listed.",
+        "inputs": {
+          "amount_30d": 0,
+          "circulating": 230000000.0,
+          "pct": 0.0
+        },
+        "sources": [
+          "DefiLlama unlocks (humidifi)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No issuer stablecoin and no buyback program.",
+        "inputs": {},
+        "sources": [
+          "project docs"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama, Solscan, Helius.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "treasury: cobertura parcial das carteiras do time (dito no card)",
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje"
+    ]
+  },
+  "raw": {
+    "symbol": "WET",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0316479009,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:humidifi",
+      "fetched_at": "2026-12-12T11:20:18.007469Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 230000000.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/humidifi",
+      "fetched_at": "2026-12-12T11:20:18.186259Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 81123966.0,
+      "holdings_30d_ago": 81123966.0,
+      "holdings_30d_ago_source": "reconstructed from 30 days of wallet transfers",
+      "exchange_outflow_30d": 0.0,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 0,
+      "items": [],
+      "sources": [
+        "DefiLlama unlocks (humidifi)"
+      ],
+      "recurring": false,
+      "schedule_end": "2027-12-04",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "humidifi",
+      "all_amount": 0.0
+    },
+    "v2": {
+      "symbol": "WET",
+      "as_of": "2026-12-12",
+      "price": 0.0316479009,
+      "circulating": 230000000.0,
+      "volume_avg_usd_30d": 1147806.0410767843,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 0.0,
+      "insider_tokens_30d_incl_mixed": 0.0,
+      "notes": [],
+      "days_to_absorb": 0.0,
+      "days_to_absorb_incl_mixed": 0.0,
+      "gross_issuance_tokens_30d": 0.0,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.0
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "WET",
+    "ov": "MEDIUM",
+    "sub": "HumidiFi, public data and reporting as of Dec 12, 2026",
+    "lead": "A Foundation and Labs unlock worth 62% of the float is scheduled; the vesting pools were still full on Dec 5.",
+    "rows": [
+      [
+        "81.1M",
+        "Treasury and team wallets",
+        "MEDIUM",
+        "Held by tracked team wallets, 35.3% of circulating. No lock found. Coverage is partial: 2 tracked wallets."
+      ],
+      [
+        "None",
+        "Loans backed by WET",
+        "LOW",
+        "No WET-backed loans by the issuer found in public sources."
+      ],
+      [
+        "0.0%",
+        "Unlocks and vesting",
+        "LOW",
+        "Of circulating: 0 WET unlock in the next 30 days to recipients not listed."
+      ],
+      [
+        "None",
+        "Stablecoin and buybacks",
+        "LOW",
+        "No issuer stablecoin and no buyback program."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama, Solscan, Helius.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

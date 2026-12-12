@@ -1,0 +1,25 @@
+symbol: MORPHO
+name: Morpho
+chain: ethereum
+coingecko_id: morpho
+defillama_slug: morpho
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 04/12/2026 na ampliação da cobertura: valor
+  de mercado acima de US$ 50 mi e ao menos 3% do circulante a liberar em 12 meses). Não conferido com os documentos do projeto;
+  empréstimos e stablecoin/recompras ainda não pesquisados. Carteira: Morpho Seed Funding (tag pública do Etherscan, 04/12/2026).
+  O "MORPHO Wrapper" é o contrato de troca do token antigo, não carteira do time.'
+token_address: '0x58d97b57bb95320f9a05dc918aef65434969c2b2'
+decimals: 18
+treasury_wallets:
+- address: '0x6abfd6139c7c3cc270ee2ce132e309f59caaf6a2'
+  label: Morpho Seed Funding
+  attribution_source: 'Etherscan public name tag ''Morpho: Seed Funding'' (top holders, 04/12/2026: 76,257,889 MORPHO)'
+  source_short: Etherscan
+wallet_coverage: partial

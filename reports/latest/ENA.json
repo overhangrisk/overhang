@@ -1,0 +1,195 @@
+{
+  "card": {
+    "symbol": "ENA",
+    "name": "Ethena",
+    "as_of": "2026-12-12",
+    "overall": "MEDIUM",
+    "lead": "Team tokens keep vesting. Buybacks are approved but stay off until USDe reaches $7.5B.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "0.7%",
+        "text": "Of circulating: 93.8M ENA unlock in the next 30 days to Team. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 93750000.0,
+          "circulating": 13593750000.0,
+          "pct": 0.689655
+        },
+        "sources": [
+          "DefiLlama unlocks (ethena)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by ENA",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No ENA-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "LOW",
+        "headline": "14.2M",
+        "text": "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet.",
+        "inputs": {},
+        "sources": [
+          "onchain",
+          "Lookonchain, Arkham"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "LOW",
+        "headline": "$1.00",
+        "text": "Near $1 now. Supply history building. Buybacks stay off until USDe hits $7.5B.",
+        "inputs": {
+          "supply_drop_pct": null
+        },
+        "sources": [
+          "DefiLlama price"
+        ],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable: sem hist\u00f3rico de oferta de 30 dias"
+        ]
+      }
+    ],
+    "sources_line": "Sources: Arkham, CoinGecko, DefiLlama, Lookonchain, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "treasury: cobertura parcial das carteiras do time (dito no card)",
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje",
+      "stable: sem hist\u00f3rico de oferta de 30 dias"
+    ]
+  },
+  "raw": {
+    "symbol": "ENA",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.098246918,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:ethena",
+      "fetched_at": "2026-12-12T11:18:43.342004Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 13593750000.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/ethena",
+      "fetched_at": "2026-12-12T11:18:43.728904Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 14166252.043756846,
+      "holdings_30d_ago": 14166252.043756846,
+      "holdings_30d_ago_source": "reconstructed from 30 days of wallet transfers",
+      "exchange_outflow_30d": 0.0,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": 0.9998547819999999,
+      "supply_now": 4693754571.186719,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 93750000.0,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 93750000.0,
+          "recipients": [
+            "Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (ethena)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-05",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "ethena",
+      "all_amount": 93750000.0
+    },
+    "v2": {
+      "symbol": "ENA",
+      "as_of": "2026-12-12",
+      "price": 0.098246918,
+      "circulating": 13593750000.0,
+      "volume_avg_usd_30d": 272254009.33887136,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 93750000.0,
+      "insider_tokens_30d_incl_mixed": 93750000.0,
+      "notes": [],
+      "days_to_absorb": 0.034,
+      "days_to_absorb_incl_mixed": 0.034,
+      "gross_issuance_tokens_30d": 93750000.0,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.69
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "ENA",
+    "ov": "MEDIUM",
+    "sub": "Ethena, public data and reporting as of Dec 12, 2026",
+    "lead": "Team tokens keep vesting. Buybacks are approved but stay off until USDe reaches $7.5B.",
+    "rows": [
+      [
+        "0.7%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 93.8M ENA unlock in the next 30 days to Team. Vesting runs to 2027."
+      ],
+      [
+        "None",
+        "Loans backed by ENA",
+        "LOW",
+        "No ENA-backed loans by the issuer found in public sources."
+      ],
+      [
+        "14.2M",
+        "Treasury and team wallets",
+        "LOW",
+        "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet."
+      ],
+      [
+        "$1.00",
+        "Stablecoin and buybacks",
+        "LOW",
+        "Near $1 now. Supply history building. Buybacks stay off until USDe hits $7.5B."
+      ]
+    ],
+    "src": "Sources: Arkham, CoinGecko, DefiLlama, Lookonchain, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

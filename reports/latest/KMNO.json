@@ -1,0 +1,201 @@
+{
+  "card": {
+    "symbol": "KMNO",
+    "name": "Kamino",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 226M KMNO unlock in the next 30 days to Core Contributors, Key Stakeholders & Advisors. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "3.6%",
+        "text": "Of circulating: 226M KMNO unlock in the next 30 days to Core Contributors, Key Stakeholders & Advisors. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 225877514.17865753,
+          "circulating": 6195205877.5,
+          "pct": 3.646005
+        },
+        "sources": [
+          "DefiLlama unlocks (kamino)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by KMNO",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token",
+      "linha 1: texto longo demais (4 linhas)"
+    ]
+  },
+  "raw": {
+    "symbol": "KMNO",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.0183101072,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:kamino",
+      "fetched_at": "2026-12-12T11:19:03.300213Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 6195205877.5,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/kamino",
+      "fetched_at": "2026-12-12T11:19:03.454755Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 225877514.17865753,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 82137277.8831482,
+          "recipients": [
+            "Core Contributors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 143740236.29550934,
+          "recipients": [
+            "Key Stakeholders & Advisors"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (kamino)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-04-30",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "kamino",
+      "all_amount": 225877514.17865753
+    },
+    "v2": {
+      "symbol": "KMNO",
+      "as_of": "2026-12-12",
+      "price": 0.0183101072,
+      "circulating": 6195205877.5,
+      "volume_avg_usd_30d": 5572573.688353284,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 225877514.17865753,
+      "insider_tokens_30d_incl_mixed": 225877514.17865753,
+      "notes": [],
+      "days_to_absorb": 0.742,
+      "days_to_absorb_incl_mixed": 0.742,
+      "gross_issuance_tokens_30d": 225877514.17865753,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 3.646
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "KMNO",
+    "ov": "UNKNOWN",
+    "sub": "Kamino, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 226M KMNO unlock in the next 30 days to Core Contributors, Key Stakeholders & Advisors. Vesting runs to 2027.",
+    "rows": [
+      [
+        "3.6%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 226M KMNO unlock in the next 30 days to Core Contributors, Key Stakeholders & Advisors. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by KMNO",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

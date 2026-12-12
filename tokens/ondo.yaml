@@ -1,0 +1,19 @@
+symbol: ONDO
+name: Ondo Finance
+lead: 1.71B ONDO, about 35% of circulating, unlocks Jan 17. More than half goes to the team and private investors.
+chain: ethereum
+coingecko_id: ondo-finance
+defillama_slug: ondo-finance
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlock de jan/2027 conferido em 02/12/2026: o plano oficial da Ondo Foundation (blog ''Unlocking ONDO'',
+  dez/2023) libera as parcelas 12, 24, 36, 48 e 60 meses depois do lançamento de 18/01/2024; jan/2027 é a de 36
+  meses. Valores pelo DefiLlama (17/01/2027 17:25 UTC): Ecosystem Growth 792M, Protocol Development 660M, Private
+  Sales 258M, total 1,71B (35,1% do circulante); batem com 20% de cada alocação. A Tokenomist mostra 1,94B (mais
+  Ecosystem Growth). Carteiras, empréstimos e recompras ainda não pesquisados.'

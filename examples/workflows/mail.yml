@@ -1,0 +1,56 @@
+name: mail
+# Envio manual da lista por e-mail (Resend). Só roda quando alguém clica em Run workflow.
+# audience=test manda só para MAIL_TEST_TO; audience=list manda para todo o segmento do Resend.
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "card ou watch"
+        type: choice
+        options: [card, watch]
+        default: card
+      symbol:
+        description: "Token do card (ex.: WET)"
+        required: false
+      week:
+        description: "Segunda-feira do Unlock Watch (YYYY-MM-DD)"
+        required: false
+      audience:
+        description: "test = só para você; list = lista inteira"
+        type: choice
+        options: [test, list]
+        default: test
+permissions:
+  contents: write
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    env:
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID }}
+      MAIL_TEST_TO: ${{ secrets.MAIL_TEST_TO }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Gerar Unlock Watch (sem arte)
+        if: ${{ inputs.kind == 'watch' }}
+        run: python -m overhang unlock-watch --week "${{ inputs.week }}" --no-render
+      - name: Enviar
+        run: |
+          args="--kind ${{ inputs.kind }}"
+          if [ -n "${{ inputs.symbol }}" ]; then args="$args --symbol ${{ inputs.symbol }}"; fi
+          if [ -n "${{ inputs.week }}" ]; then args="$args --week ${{ inputs.week }}"; fi
+          if [ "${{ inputs.audience }}" = "test" ]; then args="$args --test"; fi
+          python -m overhang mail send $args
+      - name: Guardar controle de sincronização (só hashes)
+        if: ${{ inputs.audience == 'list' }}
+        run: |
+          git config user.name "overhang-bot"
+          git config user.email "contact@overhangrisk.com"
+          git add data/mail_synced.json
+          git diff --cached --quiet || git commit -m "mail: sync"
+          git pull --rebase -q && git push

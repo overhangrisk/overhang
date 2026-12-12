@@ -1,0 +1,26 @@
+symbol: M
+name: MemeCore
+wallet_coverage: partial
+chain: bsc
+coingecko_id: memecore
+defillama_slug: memecore
+team_wallets:
+- address: '0x6f1f0a1ccc76d2d292249b19c19e401f0e843ba9'
+  label: Suspected MemeCore team wallet
+  attribution_source: 'ZachXBT (X, abr/2026) via Blockport e Cointelegraph: recebeu 200M M no TGE e mandou 5,3M
+    para a Kraken'
+  source_short: ZachXBT
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks pelo DefiLlama (Team, Investors): tranche mensal de 56,1M M, das quais ~20,1M para time e investidores
+  (CryptoTicker). Empréstimos: nenhum empréstimo da MemeCore Foundation com M como garantia encontrado (busca em
+  02/12/2026). Recompras: a Foundation anunciou recompra de US$10M em jul/2026 (BeInCrypto, Traders Union), sem
+  dados mensais de execução; o sinal fica n/a. Carteira do time: 0x6f1f, apontada pelo ZachXBT como suspeita de
+  ser do time (atribuição não confirmada pela MemeCore). Monitorada na BSC, onde tinha ~9,3M M em 02/12/2026 (BscScan);
+  a maior parte da oferta fica na rede própria da MemeCore, que o robô ainda não lê.'
+unreviewed:
+- stable_buyback
+token_address: '0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa'
+decimals: 18

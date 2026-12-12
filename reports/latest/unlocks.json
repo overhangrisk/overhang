@@ -1,0 +1,1291 @@
+{
+  "as_of": "2026-12-12",
+  "days": 60,
+  "events": [
+    {
+      "date": "2026-12-13",
+      "kind": "cliff",
+      "amount": 119861110.0,
+      "recipients": [
+        "Private Sale",
+        "Strategic Allocation",
+        "Team",
+        "Staking Rewards"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "SEI",
+      "name": "Sei",
+      "page": "/sei",
+      "overall": "UNKNOWN",
+      "usd": 3510034.0805175803,
+      "pct_circ": 1.7870700491456382
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "cliff",
+      "amount": 226356430.82608694,
+      "recipients": [
+        "Starkware",
+        "Early Contributors",
+        "Investors",
+        "Community Rebates",
+        "Foundation Strategic Reserves",
+        "Foundation Treasury",
+        "Donations",
+        "Grants including Development Partners"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "page": "/strk",
+      "overall": "UNKNOWN",
+      "usd": 8558439.72371067,
+      "pct_circ": 2.863152270354614
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "cliff",
+      "amount": 92645833.33333325,
+      "recipients": [
+        "Team, Contributors & Advisors",
+        "Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "page": "/arb",
+      "overall": "UNKNOWN",
+      "usd": 9071282.008204158,
+      "pct_circ": 1.3239525184296699
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "cliff",
+      "amount": 173038250.0,
+      "recipients": [
+        "Investors",
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ZK",
+      "name": "ZKsync",
+      "page": "/zk",
+      "overall": "UNKNOWN",
+      "usd": 999275.10839541,
+      "pct_circ": 1.5237031511593935
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "cliff",
+      "amount": 23625000.0,
+      "recipients": [
+        "Core Contributors",
+        "Strategic Partners"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "page": "/zro",
+      "overall": "UNKNOWN",
+      "usd": 15048082.14525,
+      "pct_circ": 3.604579926565104
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "cliff",
+      "amount": 12328168.846357256,
+      "recipients": [
+        "Tangle Ecosystem Association",
+        "IOTA Foundation",
+        "IOTA DLT Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "page": "/iota",
+      "overall": "UNKNOWN",
+      "usd": 308275.0871719109,
+      "pct_circ": 0.2573991576043785
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "cliff",
+      "amount": 36583333.33333331,
+      "recipients": [
+        "TON Believers Fund"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "TON",
+      "name": "Toncoin",
+      "page": "/ton",
+      "overall": "UNKNOWN",
+      "usd": 28428546.23149999,
+      "pct_circ": 1.2509433728072916
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "cliff",
+      "amount": 492708333.3333336,
+      "recipients": [
+        "Investors",
+        "Category Labs Treasury"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "MON",
+      "name": "Monad",
+      "page": "/mon",
+      "overall": "UNKNOWN",
+      "usd": 3062990.9245833354,
+      "pct_circ": 1.8999383987855774
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "cliff",
+      "amount": 50411392.40506327,
+      "recipients": [
+        "Guardian Nodes",
+        "Core Contributors",
+        "Strategic Network Participants",
+        "Ecosystem & Incubation"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "W",
+      "name": "Wormhole",
+      "page": "/w",
+      "overall": "UNKNOWN",
+      "usd": 354397.1710841771,
+      "pct_circ": 0.7264368170788399
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "cliff",
+      "amount": 227777777.77777767,
+      "recipients": [
+        "Team",
+        "Investors",
+        "Ecosystem & Growth"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "XPL",
+      "name": "Plasma",
+      "page": "/xpl",
+      "overall": "UNKNOWN",
+      "usd": 5564611.111111108,
+      "pct_circ": 4.565701559020032
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "cliff",
+      "amount": 32708333.330000043,
+      "recipients": [
+        "Subsidies",
+        "Mysten Labs",
+        "Community Reserve"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "WAL",
+      "name": "Walrus",
+      "page": "/wal",
+      "overall": "UNKNOWN",
+      "usd": 618834.3988119349,
+      "pct_circ": 1.2005811729295726
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "cliff",
+      "amount": 12916666.666666666,
+      "recipients": [
+        "Core Contributors",
+        "Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "KNTQ",
+      "name": "Kinetiq",
+      "page": "/kntq",
+      "overall": "UNKNOWN",
+      "usd": 2266898.9120129175,
+      "pct_circ": 3.434769506877407
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "cliff",
+      "amount": 203055555.55555555,
+      "recipients": [
+        "Core Team & Early Contributors",
+        "Investors",
+        "Ecosystem",
+        "Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "page": "/ff",
+      "overall": "UNKNOWN",
+      "usd": 8757115.824722223,
+      "pct_circ": 5.416018376861236
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "cliff",
+      "amount": 2250000.0,
+      "recipients": [
+        "Ecosystem & Community"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "ASTER",
+      "name": "Aster",
+      "page": "/aster",
+      "overall": "UNKNOWN",
+      "usd": 874327.6079999999,
+      "pct_circ": 0.08892655451330403
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "cliff",
+      "amount": 20833333.329999983,
+      "recipients": [
+        "Early Contributor"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "WAL",
+      "name": "Walrus",
+      "page": "/wal",
+      "overall": "UNKNOWN",
+      "usd": 394162.0374369337,
+      "pct_circ": 0.7647013839871524
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "cliff",
+      "amount": 36820227.0,
+      "recipients": [
+        "Investors",
+        "Early Contributors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "EIGEN",
+      "name": "EigenCloud",
+      "page": "/eigen",
+      "overall": "UNKNOWN",
+      "usd": 2410422.5370710106,
+      "pct_circ": 3.4501243202172502
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "cliff",
+      "amount": 56111111.111111134,
+      "recipients": [
+        "Investors",
+        "Foundation",
+        "Community",
+        "Team"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "M",
+      "name": "MemeCore",
+      "page": "/m",
+      "overall": "UNKNOWN",
+      "usd": 30201296.087189104,
+      "pct_circ": 2.431157267106789
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "cliff",
+      "amount": 841176470.0,
+      "recipients": [
+        "Founders and Team",
+        "Ecosystem Development"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "XDC",
+      "name": "XDC Network",
+      "page": "/xdc",
+      "overall": "UNKNOWN",
+      "usd": 20168926.41060174,
+      "pct_circ": 4.21712342141541
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "cliff",
+      "amount": 93750000.0,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "page": "/ena",
+      "overall": "MEDIUM",
+      "usd": 9210648.5625,
+      "pct_circ": 0.6896551724137931
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "cliff",
+      "amount": 12328168.846357286,
+      "recipients": [
+        "Tangle Ecosystem Association",
+        "IOTA Foundation",
+        "IOTA DLT Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "page": "/iota",
+      "overall": "UNKNOWN",
+      "usd": 308275.08717191167,
+      "pct_circ": 0.2573991576043791
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "cliff",
+      "amount": 50411392.40506327,
+      "recipients": [
+        "Guardian Nodes",
+        "Core Contributors",
+        "Strategic Network Participants",
+        "Ecosystem & Incubation"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "W",
+      "name": "Wormhole",
+      "page": "/w",
+      "overall": "UNKNOWN",
+      "usd": 354397.1710841771,
+      "pct_circ": 0.7264368170788399
+    },
+    {
+      "date": "2027-01-11",
+      "kind": "cliff",
+      "amount": 6875000000.0,
+      "recipients": [
+        "Team",
+        "Existing Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama emissions",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "page": "/pump",
+      "overall": "MEDIUM",
+      "usd": 16030713.737499999,
+      "pct_circ": 1.9667341164929366
+    },
+    {
+      "date": "2027-01-12",
+      "kind": "cliff",
+      "amount": 119861110.0,
+      "recipients": [
+        "Private Sale",
+        "Strategic Allocation",
+        "Team",
+        "Staking Rewards"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "SEI",
+      "name": "Sei",
+      "page": "/sei",
+      "overall": "UNKNOWN",
+      "usd": 3510034.0805175803,
+      "pct_circ": 1.7870700491456382
+    },
+    {
+      "date": "2027-01-12",
+      "kind": "cliff",
+      "amount": 4543477.998058334,
+      "recipients": [
+        "Community",
+        "Foundation"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "APT",
+      "name": "Aptos",
+      "page": "/apt",
+      "overall": "UNKNOWN",
+      "usd": 1514885.7798517782,
+      "pct_circ": 0.5103269488173542
+    },
+    {
+      "date": "2027-01-13",
+      "kind": "cliff",
+      "amount": 226356430.82608694,
+      "recipients": [
+        "Starkware",
+        "Early Contributors",
+        "Investors",
+        "Community Rebates",
+        "Foundation Strategic Reserves",
+        "Foundation Treasury",
+        "Donations",
+        "Grants including Development Partners"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "page": "/strk",
+      "overall": "UNKNOWN",
+      "usd": 8558439.72371067,
+      "pct_circ": 2.863152270354614
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "cliff",
+      "amount": 92645833.33333325,
+      "recipients": [
+        "Team, Contributors & Advisors",
+        "Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "page": "/arb",
+      "overall": "UNKNOWN",
+      "usd": 9071282.008204158,
+      "pct_circ": 1.3239525184296699
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "cliff",
+      "amount": 618333333.333333,
+      "recipients": [
+        "Validators",
+        "Core Contributors",
+        "Strategic Partners",
+        "Community & Launch",
+        "Ecosystem",
+        "deBridge Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "DBR",
+      "name": "deBridge",
+      "page": "/dbr",
+      "overall": "UNKNOWN",
+      "usd": 8287372.400999996,
+      "pct_circ": 9.46573105076527
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "cliff",
+      "amount": 173038250.0,
+      "recipients": [
+        "Investors",
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ZK",
+      "name": "ZKsync",
+      "page": "/zk",
+      "overall": "UNKNOWN",
+      "usd": 999275.10839541,
+      "pct_circ": 1.5237031511593935
+    },
+    {
+      "date": "2027-01-17",
+      "kind": "cliff",
+      "amount": 1710101379.6400003,
+      "recipients": [
+        "Protocol Development",
+        "Private Sales",
+        "Ecosystem Growth"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "ONDO",
+      "name": "Ondo Finance",
+      "page": "/ondo",
+      "overall": "UNKNOWN",
+      "usd": 370207938.5322558,
+      "pct_circ": 35.11984507960238
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "cliff",
+      "amount": 12328168.846357286,
+      "recipients": [
+        "Tangle Ecosystem Association",
+        "IOTA Foundation",
+        "IOTA DLT Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "page": "/iota",
+      "overall": "UNKNOWN",
+      "usd": 308275.08717191167,
+      "pct_circ": 0.2573991576043791
+    },
+    {
+      "date": "2027-01-20",
+      "kind": "cliff",
+      "amount": 23625000.0,
+      "recipients": [
+        "Core Contributors",
+        "Strategic Partners"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "page": "/zro",
+      "overall": "UNKNOWN",
+      "usd": 15048082.14525,
+      "pct_circ": 3.604579926565104
+    },
+    {
+      "date": "2027-01-21",
+      "kind": "cliff",
+      "amount": 50411392.40506327,
+      "recipients": [
+        "Guardian Nodes",
+        "Core Contributors",
+        "Strategic Network Participants",
+        "Ecosystem & Incubation"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "W",
+      "name": "Wormhole",
+      "page": "/w",
+      "overall": "UNKNOWN",
+      "usd": 354397.1710841771,
+      "pct_circ": 0.7264368170788399
+    },
+    {
+      "date": "2027-01-22",
+      "kind": "cliff",
+      "amount": 36583333.33333331,
+      "recipients": [
+        "TON Believers Fund"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "TON",
+      "name": "Toncoin",
+      "page": "/ton",
+      "overall": "UNKNOWN",
+      "usd": 28428546.23149999,
+      "pct_circ": 1.2509433728072916
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "cliff",
+      "amount": 1667000.0,
+      "recipients": [
+        "Foundation"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "page": "/avax",
+      "overall": "UNKNOWN",
+      "usd": 9718360.25006,
+      "pct_circ": 0.3729478827072385
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "cliff",
+      "amount": 227777777.7777779,
+      "recipients": [
+        "Team",
+        "Investors",
+        "Ecosystem & Growth"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "XPL",
+      "name": "Plasma",
+      "page": "/xpl",
+      "overall": "UNKNOWN",
+      "usd": 5564611.111111115,
+      "pct_circ": 4.565701559020037
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "cliff",
+      "amount": 492708333.3333336,
+      "recipients": [
+        "Investors",
+        "Category Labs Treasury"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "MON",
+      "name": "Monad",
+      "page": "/mon",
+      "overall": "UNKNOWN",
+      "usd": 3062990.9245833354,
+      "pct_circ": 1.8999383987855774
+    },
+    {
+      "date": "2027-01-25",
+      "kind": "cliff",
+      "amount": 32708333.330000043,
+      "recipients": [
+        "Subsidies",
+        "Mysten Labs",
+        "Community Reserve"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "WAL",
+      "name": "Walrus",
+      "page": "/wal",
+      "overall": "UNKNOWN",
+      "usd": 618834.3988119349,
+      "pct_circ": 1.2005811729295726
+    },
+    {
+      "date": "2027-01-27",
+      "kind": "cliff",
+      "amount": 12916666.666666668,
+      "recipients": [
+        "Core Contributors",
+        "Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "KNTQ",
+      "name": "Kinetiq",
+      "page": "/kntq",
+      "overall": "UNKNOWN",
+      "usd": 2266898.912012918,
+      "pct_circ": 3.4347695068774073
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "cliff",
+      "amount": 75000000.0,
+      "recipients": [
+        "Ecosystem"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "page": "/ff",
+      "overall": "UNKNOWN",
+      "usd": 3234502.4250000003,
+      "pct_circ": 2.0004445441211134
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "cliff",
+      "amount": 20833333.329999983,
+      "recipients": [
+        "Early Contributor"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "WAL",
+      "name": "Walrus",
+      "page": "/wal",
+      "overall": "UNKNOWN",
+      "usd": 394162.0374369337,
+      "pct_circ": 0.7647013839871524
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "cliff",
+      "amount": 128055555.55555558,
+      "recipients": [
+        "Core Team & Early Contributors",
+        "Investors",
+        "Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "page": "/ff",
+      "overall": "UNKNOWN",
+      "usd": 5522613.399722224,
+      "pct_circ": 3.4155738327401237
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "cliff",
+      "amount": 2250000.0,
+      "recipients": [
+        "Ecosystem & Community"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "ASTER",
+      "name": "Aster",
+      "page": "/aster",
+      "overall": "UNKNOWN",
+      "usd": 874327.6079999999,
+      "pct_circ": 0.08892655451330403
+    },
+    {
+      "date": "2027-01-30",
+      "kind": "cliff",
+      "amount": 36820227.0,
+      "recipients": [
+        "Investors",
+        "Early Contributors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "EIGEN",
+      "name": "EigenCloud",
+      "page": "/eigen",
+      "overall": "UNKNOWN",
+      "usd": 2410422.5370710106,
+      "pct_circ": 3.4501243202172502
+    },
+    {
+      "date": "2027-02-01",
+      "kind": "cliff",
+      "amount": 56111111.111111134,
+      "recipients": [
+        "Investors",
+        "Foundation",
+        "Community",
+        "Team"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "M",
+      "name": "MemeCore",
+      "page": "/m",
+      "overall": "UNKNOWN",
+      "usd": 30201296.087189104,
+      "pct_circ": 2.431157267106789
+    },
+    {
+      "date": "2027-02-02",
+      "kind": "cliff",
+      "amount": 12328168.846357286,
+      "recipients": [
+        "Tangle Ecosystem Association",
+        "IOTA Foundation",
+        "IOTA DLT Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "page": "/iota",
+      "overall": "UNKNOWN",
+      "usd": 308275.08717191167,
+      "pct_circ": 0.2573991576043791
+    },
+    {
+      "date": "2027-02-04",
+      "kind": "cliff",
+      "amount": 93750000.0,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "page": "/ena",
+      "overall": "MEDIUM",
+      "usd": 9210648.5625,
+      "pct_circ": 0.6896551724137931
+    },
+    {
+      "date": "2027-02-04",
+      "kind": "cliff",
+      "amount": 50411392.40506327,
+      "recipients": [
+        "Guardian Nodes",
+        "Core Contributors",
+        "Strategic Network Participants",
+        "Ecosystem & Incubation"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "W",
+      "name": "Wormhole",
+      "page": "/w",
+      "overall": "UNKNOWN",
+      "usd": 354397.1710841771,
+      "pct_circ": 0.7264368170788399
+    },
+    {
+      "date": "2027-02-10",
+      "kind": "cliff",
+      "amount": 6875000000.0,
+      "recipients": [
+        "Team",
+        "Existing Investors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama emissions",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "page": "/pump",
+      "overall": "MEDIUM",
+      "usd": 16030713.737499999,
+      "pct_circ": 1.9667341164929366
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 624128516.5980335,
+      "recipients": [
+        "App Rewards (forecast)",
+        "Validator Rewards (forecast)",
+        "Super Validator Rewards (forecast)"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "CC",
+      "name": "Canton",
+      "page": "/cc",
+      "overall": "UNKNOWN",
+      "usd": 43446333.24704919,
+      "pct_circ": 1.5523922118816813
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 29589041.09589041,
+      "recipients": [
+        "Creators & CIC Digital"
+      ],
+      "group": "INSIDERS",
+      "source": "gettrumpmemes.com",
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "page": "/trump",
+      "overall": "HIGH",
+      "usd": 21795347.44109589,
+      "pct_circ": 9.136141217067328
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 86189383.59205115,
+      "recipients": [
+        "Investors",
+        "Initial Development Team",
+        "Community"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "page": "/wld",
+      "overall": "UNKNOWN",
+      "usd": 17340553.958704676,
+      "pct_circ": 2.2514814311272104
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 8585116.864559315,
+      "recipients": [
+        "Strategic Partners",
+        "Contributors",
+        "Users & Distributors"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "page": "/morpho",
+      "overall": "UNKNOWN",
+      "usd": 11085981.32467657,
+      "pct_circ": 1.2137403983839354
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 308219.1780821979,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "page": "/vvv",
+      "overall": "UNKNOWN",
+      "usd": 6904632.49767137,
+      "pct_circ": 0.6234580650965769
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 20576296.55982921,
+      "recipients": [
+        "Investors",
+        "Core Contributors",
+        "Partners",
+        "Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "SOSO",
+      "name": "SoSoValue",
+      "page": "/soso",
+      "overall": "HIGH",
+      "usd": 5478565.379820591,
+      "pct_circ": 5.604051705801856
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 225877514.17865753,
+      "recipients": [
+        "Core Contributors",
+        "Key Stakeholders & Advisors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "page": "/kmno",
+      "overall": "UNKNOWN",
+      "usd": 4135841.498680739,
+      "pct_circ": 3.64600496973004
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 9860312.243221033,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ASTER",
+      "name": "Aster",
+      "page": "/aster",
+      "overall": "UNKNOWN",
+      "usd": 3831619.207888249,
+      "pct_circ": 0.389708264095553
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 446279209.8317814,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "MON",
+      "name": "Monad",
+      "page": "/mon",
+      "overall": "UNKNOWN",
+      "usd": 2774357.7225436973,
+      "pct_circ": 1.7209025096099864
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 31166408.22036367,
+      "recipients": [
+        "Early Backers",
+        "Ecosystem & Data Providers",
+        "Protocol Development",
+        "Core Contributors"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "RED",
+      "name": "RedStone",
+      "page": "/red",
+      "overall": "UNKNOWN",
+      "usd": 2360218.412474932,
+      "pct_circ": 5.15474124624746
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 712586517.450242,
+      "recipients": [
+        "Current & Future Team",
+        "Company"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "page": "/pengu",
+      "overall": "UNKNOWN",
+      "usd": 2285455.321825198,
+      "pct_circ": 1.1336016980071213
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 815786488.9391971,
+      "recipients": [
+        "Investors",
+        "Advisors",
+        "Team",
+        "Checkers & Compute Providers"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "ATH",
+      "name": "Aethir",
+      "page": "/ath",
+      "overall": "UNKNOWN",
+      "usd": 2152513.3455808484,
+      "pct_circ": 4.052839334327034
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 133439781.021898,
+      "recipients": [
+        "Malbec Labs",
+        "Team",
+        "Institutions",
+        "Contributors",
+        "Builders",
+        "Jump Crypto"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "2Z",
+      "name": "DoubleZero",
+      "page": "/2z",
+      "overall": "UNKNOWN",
+      "usd": 1827137.8125000026,
+      "pct_circ": 2.455294345777716
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 7771603.267321348,
+      "recipients": [
+        "R&D & Ecosystem",
+        "Inflation"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "TIA",
+      "name": "Celestia",
+      "page": "/tia",
+      "overall": "UNKNOWN",
+      "usd": 1805145.2942018455,
+      "pct_circ": 0.7783157974273026
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 209086343.07567763,
+      "recipients": [
+        "Core Contributors",
+        "Early Backers",
+        "Community & Ecosystem",
+        "Foundation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "page": "/plume",
+      "overall": "UNKNOWN",
+      "usd": 1700039.9240829248,
+      "pct_circ": 2.97404279343415
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 4291323.498553306,
+      "recipients": [
+        "Baseline Minting",
+        "Simple Minting"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "page": "/fil",
+      "overall": "UNKNOWN",
+      "usd": 1679574.8216011766,
+      "pct_circ": 0.5011203830541815
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 15400410.67761898,
+      "recipients": [
+        "Foundation"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "page": "/arb",
+      "overall": "UNKNOWN",
+      "usd": 1507908.8100616906,
+      "pct_circ": 0.2200791095280577
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 4353834.4262295365,
+      "recipients": [
+        "Core Contributors"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "ETHFI",
+      "name": "Ether.fi",
+      "page": "/ethfi",
+      "overall": "UNKNOWN",
+      "usd": 1501884.8915401686,
+      "pct_circ": 0.43602177894334854
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 52182339.80997345,
+      "recipients": [
+        "Investors",
+        "Core Contributors and EOT Labs",
+        "Staking Rewards",
+        "Treasury Inflation"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "PEAQ",
+      "name": "peaq",
+      "page": "/peaq",
+      "overall": "UNKNOWN",
+      "usd": 1020135.3959370718,
+      "pct_circ": 1.9708658020599734
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 16362199.105438739,
+      "recipients": [
+        "Investors",
+        "Advisors",
+        "Core Contributors",
+        "Ecosystem Incentives and Grants",
+        "Foundation Treasury"
+      ],
+      "group": "MIXED",
+      "source": "DefiLlama",
+      "symbol": "ARKM",
+      "name": "Arkham",
+      "page": "/arkm",
+      "overall": "UNKNOWN",
+      "usd": 956206.9157218399,
+      "pct_circ": 2.2376675681507288
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 23010000.0,
+      "recipients": [
+        "Staking Rewards"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "page": "/iota",
+      "overall": "UNKNOWN",
+      "usd": 575382.268383,
+      "pct_circ": 0.4804245212967546
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 2498825.0204046033,
+      "recipients": [
+        "Team"
+      ],
+      "group": "INSIDERS",
+      "source": "DefiLlama",
+      "symbol": "MET",
+      "name": "Meteora",
+      "page": "/met",
+      "overall": "UNKNOWN",
+      "usd": 404025.5968415397,
+      "pct_circ": 0.43638563131966795
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 44160331.72080517,
+      "recipients": [
+        "Foundation Treasury"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "W",
+      "name": "Wormhole",
+      "page": "/w",
+      "overall": "UNKNOWN",
+      "usd": 310451.58424190443,
+      "pct_circ": 0.6363579596977246
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 3593429.1581109166,
+      "recipients": [
+        "Safe DAO Treasury"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "SAFE",
+      "name": "Safe",
+      "page": "/safe",
+      "overall": "UNKNOWN",
+      "usd": 218624.22997946816,
+      "pct_circ": 0.4501152039699168
+    },
+    {
+      "date": null,
+      "kind": "linear",
+      "amount": 6057624.243882,
+      "recipients": [
+        "Initial Block Rewards"
+      ],
+      "group": "COMMUNITY",
+      "source": "DefiLlama",
+      "symbol": "S",
+      "name": "Sonic",
+      "page": "/s",
+      "overall": "UNKNOWN",
+      "usd": 149024.12959109157,
+      "pct_circ": 0.13827375820251658
+    }
+  ],
+  "notes": []
+}

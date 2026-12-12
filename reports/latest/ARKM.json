@@ -1,0 +1,209 @@
+{
+  "card": {
+    "symbol": "ARKM",
+    "name": "Arkham",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 9.72M ARKM unlock in the next 30 days to Advisors, Core Contributors, Investors. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "1.3%",
+        "text": "Of circulating: 9.72M ARKM unlock in the next 30 days to Advisors, Core Contributors, Investors. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 9718090.04931137,
+          "circulating": 731216707.0,
+          "pct": 1.32903
+        },
+        "sources": [
+          "DefiLlama unlocks (arkham)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by ARKM",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token",
+      "linha 1: texto longo demais (4 linhas)"
+    ]
+  },
+  "raw": {
+    "symbol": "ARKM",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.05844,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:arkham",
+      "fetched_at": "2026-12-12T11:18:16.001916Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 731216707.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/arkham",
+      "fetched_at": "2026-12-12T11:18:16.120355Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 9718090.04931137,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 4790145.985401571,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 821167.8832116723,
+          "recipients": [
+            "Advisors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 4106776.1806981266,
+          "recipients": [
+            "Core Contributors"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (arkham)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "arkham",
+      "all_amount": 16362199.105438739
+    },
+    "v2": {
+      "symbol": "ARKM",
+      "as_of": "2026-12-12",
+      "price": 0.05844,
+      "circulating": 731216707.0,
+      "volume_avg_usd_30d": 4468882.881174917,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 9718090.04931137,
+      "insider_tokens_30d_incl_mixed": 9718090.04931137,
+      "notes": [],
+      "days_to_absorb": 0.127,
+      "days_to_absorb_incl_mixed": 0.127,
+      "gross_issuance_tokens_30d": 16362199.105438739,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 2.238
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "ARKM",
+    "ov": "UNKNOWN",
+    "sub": "Arkham, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 9.72M ARKM unlock in the next 30 days to Advisors, Core Contributors, Investors. Vesting runs to 2027.",
+    "rows": [
+      [
+        "1.3%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 9.72M ARKM unlock in the next 30 days to Advisors, Core Contributors, Investors. Vesting runs to 2027."
+      ],
+      [
+        "n/a",
+        "Loans backed by ARKM",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

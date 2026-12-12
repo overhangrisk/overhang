@@ -1,0 +1,201 @@
+{
+  "card": {
+    "symbol": "WLD",
+    "name": "Worldcoin",
+    "as_of": "2026-12-12",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 38.3M WLD unlock in the next 30 days to Initial Development Team, Investors. Vesting runs to 2027.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "1.0%",
+        "text": "Of circulating: 38.3M WLD unlock in the next 30 days to Initial Development Team, Investors. Vesting runs to 2027.",
+        "inputs": {
+          "amount_30d": 38275971.49354756,
+          "circulating": 3828118784.390782,
+          "pct": 0.999864
+        },
+        "sources": [
+          "DefiLlama unlocks (worldcoin)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "LOW",
+        "headline": "1.18B",
+        "text": "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet.",
+        "inputs": {},
+        "sources": [
+          "onchain",
+          "Etherscan"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by WLD",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "nenhum endere\u00e7o de corretora cadastrado: dep\u00f3sitos em corretora n\u00e3o s\u00e3o detectados",
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "treasury: cobertura parcial das carteiras do time (dito no card)",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "WLD",
+    "as_of": "2026-12-12",
+    "price": {
+      "value": 0.20119129800000002,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:worldcoin-wld",
+      "fetched_at": "2026-12-12T11:20:21.836950Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 3828118784.390782,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/worldcoin-wld",
+      "fetched_at": "2026-12-12T11:20:22.190679Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 1183211975.8999953,
+      "holdings_30d_ago": 1183211975.8999953,
+      "holdings_30d_ago_source": "reconstructed from 30 days of wallet transfers",
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 38275971.49354756,
+      "items": [
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 22177065.028449297,
+          "recipients": [
+            "Investors"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-12..2027-01-11",
+          "amount": 16098906.465098262,
+          "recipients": [
+            "Initial Development Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (worldcoin)"
+      ],
+      "recurring": true,
+      "schedule_end": "2027-12-12",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "worldcoin-wld",
+      "all_amount": 86189383.59205115
+    },
+    "v2": {
+      "symbol": "WLD",
+      "as_of": "2026-12-12",
+      "price": 0.20119129800000002,
+      "circulating": 3828118784.390782,
+      "volume_avg_usd_30d": 110617995.4263134,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 38275971.49354756,
+      "insider_tokens_30d_incl_mixed": 38275971.49354756,
+      "notes": [],
+      "days_to_absorb": 0.07,
+      "days_to_absorb_incl_mixed": 0.07,
+      "gross_issuance_tokens_30d": 86189383.59205115,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 2.251
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "WLD",
+    "ov": "UNKNOWN",
+    "sub": "Worldcoin, public data and reporting as of Dec 12, 2026",
+    "lead": "Unlocks and vesting: Of circulating: 38.3M WLD unlock in the next 30 days to Initial Development Team, Investors. Vesting runs to 2027.",
+    "rows": [
+      [
+        "1.0%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 38.3M WLD unlock in the next 30 days to Initial Development Team, Investors. Vesting runs to 2027."
+      ],
+      [
+        "1.18B",
+        "Treasury and team wallets",
+        "LOW",
+        "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet."
+      ],
+      [
+        "n/a",
+        "Loans backed by WLD",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama, Etherscan.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

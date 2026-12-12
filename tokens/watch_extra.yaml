@@ -1,0 +1,24 @@
+# Unlocks de tokens fora da carteira, para o Unlock Watch de segunda. Cadastrar toda semana, com fonte.
+# Cruzar pelo menos duas fontes (DefiLlama, Tokenomist, Datawallet, Tokentoria).
+events:
+  - date: 2026-12-08
+    symbol: STABLE
+    amount: 888890000
+    pct_circulating: 4.9
+    recipients: ["Ecosystem", "Community"]
+    coingecko_id: TODO
+    source: "DefiLlama, Tokentoria"
+    exclude: "Stable whitepaper v2.0 colocou o ecossistema travado no Universal Lock (liberação só a partir de 08/12/2027); este evento é do cronograma antigo"
+  - date: 2026-12-12
+    symbol: M
+    amount: 56110000
+    recipients: ["Community", "Investors", "Foundation", "Core Contributors"]
+    coingecko_id: memecore
+    source: "Tokenomist, CryptoTicker"
+  - date: 2026-12-12
+    symbol: APT
+    amount: 4540000
+    pct_circulating: 0.5
+    recipients: ["Community", "Foundation"]
+    coingecko_id: aptos
+    source: "Datawallet, Tokentoria"
