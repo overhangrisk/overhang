@@ -1,0 +1,15 @@
+symbol: TON
+name: Toncoin
+chain: ton
+coingecko_id: the-open-network
+defillama_slug: ton
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 02/12/2026 para o calendário). Não
+  conferido com os documentos do projeto; carteiras, empréstimos e stablecoin/recompras ainda não pesquisados.

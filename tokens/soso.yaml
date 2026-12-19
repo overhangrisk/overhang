@@ -1,0 +1,18 @@
+symbol: SOSO
+name: SoSoValue
+chain: unknown
+coingecko_id: sosovalue
+defillama_slug: sosovalue
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks conferidos em 04/12/2026 com o whitepaper (Core Contributors 33%: cliff de 18 meses e 36 meses lineares mensais;
+  Investors 16,5%: cliff de 12 meses e 18 meses lineares mensais; https://sosovalue-white-paper.gitbook.io/sosovalue-whitepaper/8.-tokennomics/8.2-tokenomics)
+  e com o calendário da Coinlaunch/Tokenomist: ~19,31M SOSO todo dia 24 (Core 9,17M, Investors 9,17M, Partners ~0,97M), próximo
+  em 24/12/2026. O DefiLlama modela como liberação semanal contínua; o total do mês bate. HIGH confirmado (19M ≈ 5,2% do circulante).
+  Carteiras, empréstimos e stablecoin/recompras ainda não pesquisados.'

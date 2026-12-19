@@ -1,0 +1,136 @@
+[
+  {
+    "id": "live:TRUMP:move:2ixQ5qM3AJde49K543ED9nU5mpZAj2jto3Dr4Gcy5zq1ZEWyWRpoPoJXMc8wyy5dAXr8Xupyc1AqA6kFBfNXBdT4",
+    "date": "2026-12-19",
+    "time": "2026-12-19T13:07:42+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 2445205.479452,
+    "tx": "2ixQ5qM3AJde49K543ED9nU5mpZAj2jto3Dr4Gcy5zq1ZEWyWRpoPoJXMc8wyy5dAXr8Xupyc1AqA6kFBfNXBdT4",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 2.45M TRUMP (0.68% of circulating) to Adui…PUU4, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:3J3sHUzjQ4SENmzbCbtRG6VXYKvBAkC24uVpWiJq1enp9h79JBk3A4umKCaq6mDkuYVQ9gwhXa8bY5ABW8JSBs9x",
+    "date": "2026-12-19",
+    "time": "2026-12-19T13:05:58+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 5849127.123288,
+    "tx": "3J3sHUzjQ4SENmzbCbtRG6VXYKvBAkC24uVpWiJq1enp9h79JBk3A4umKCaq6mDkuYVQ9gwhXa8bY5ABW8JSBs9x",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 5.85M TRUMP (1.63% of circulating) to 3S7z…Ed9D, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:5tRFzYfjLnayxG6rfP2r61iZE2Er6ZhsYcazpEhsepW5wAnDshNWkM6g1mVVP1jCU99ohj9bRBzREhF5QhWzmoLw",
+    "date": "2026-12-19",
+    "time": "2026-12-19T13:04:42+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 2445205.479452,
+    "tx": "5tRFzYfjLnayxG6rfP2r61iZE2Er6ZhsYcazpEhsepW5wAnDshNWkM6g1mVVP1jCU99ohj9bRBzREhF5QhWzmoLw",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 2.45M TRUMP (0.68% of circulating) to 9msf…Fnbq, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:3LDSMpbAbE8eUvGxsqKCQxu21Lpa5BMcq565aC4g7ndQDpUTZ1jhU2HBEYJyz2yZC6D1Edmmc31W6wJfjYdhLC8k",
+    "date": "2026-12-18",
+    "time": "2026-12-18T17:55:05+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 3952366.79452,
+    "tx": "3LDSMpbAbE8eUvGxsqKCQxu21Lpa5BMcq565aC4g7ndQDpUTZ1jhU2HBEYJyz2yZC6D1Edmmc31W6wJfjYdhLC8k",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 3.95M TRUMP (1.12% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:MORPHO:move:0x5fea041a21bc336cf9918915cdf68e5c072063bcf2cd2dbf37a5bc77db4292bc",
+    "date": "2026-12-18",
+    "time": "2026-12-18T11:50:59+00:00",
+    "symbol": "MORPHO",
+    "kind": "team_move",
+    "amount_tokens": 2499999.0,
+    "tx": "0x5fea041a21bc336cf9918915cdf68e5c072063bcf2cd2dbf37a5bc77db4292bc",
+    "message": "MORPHO · Team wallet Morpho Seed Funding moved 2.5M MORPHO (0.35% of circulating) to 0x67…0f26, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:38zXE3BDvc3Uxxyupojr3MQozSn3G7ecFqZkLiqGif8gXk3DgBJxGijBmLPiAnuqLFwpNpCfidgxDJtyUBSE11f4",
+    "date": "2026-12-17",
+    "time": "2026-12-17T13:55:37+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "38zXE3BDvc3Uxxyupojr3MQozSn3G7ecFqZkLiqGif8gXk3DgBJxGijBmLPiAnuqLFwpNpCfidgxDJtyUBSE11f4",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (2.91% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:yJA2yfJcWx9zwd1q5naCtmqgUqV1EJ92uZicfYP1HpugKkGYuASiqiswAmFbUKJketUVSh7s3hEKRsaRFtkGudo",
+    "date": "2026-12-16",
+    "time": "2026-12-16T22:29:46+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "yJA2yfJcWx9zwd1q5naCtmqgUqV1EJ92uZicfYP1HpugKkGYuASiqiswAmFbUKJketUVSh7s3hEKRsaRFtkGudo",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.00% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:2vAXhr6hQ7khiVApfMV2KBhad91e4vsMQ4euVcW7nV6ta16WTEFu6gMBKqAzyvCGceZn4dp9UJsFUiyjAVYbppvJ",
+    "date": "2026-12-15",
+    "time": "2026-12-15T18:50:32+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "2vAXhr6hQ7khiVApfMV2KBhad91e4vsMQ4euVcW7nV6ta16WTEFu6gMBKqAzyvCGceZn4dp9UJsFUiyjAVYbppvJ",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.09% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:3Wipkf1zmYNUsj61D9ztySymLvsLEWe1HYkkvnu18vNUaUR5UyDnTRYmGsyMQ9cLpeHtwUD17n4vMCdg4Um4DVUd",
+    "date": "2026-12-11",
+    "time": "2026-12-11T16:03:22+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "3Wipkf1zmYNUsj61D9ztySymLvsLEWe1HYkkvnu18vNUaUR5UyDnTRYmGsyMQ9cLpeHtwUD17n4vMCdg4Um4DVUd",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.19% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:4brEWoNReFUvSK3Vr2d4YiqKT2kNuDSkCkNcqm8pM8F9AyxnfniRYR2GKinc2Z2hbPpAJsostPEc54tPyHkyTz83",
+    "date": "2026-12-10",
+    "time": "2026-12-10T20:38:23+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "4brEWoNReFUvSK3Vr2d4YiqKT2kNuDSkCkNcqm8pM8F9AyxnfniRYR2GKinc2Z2hbPpAJsostPEc54tPyHkyTz83",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.29% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:TRUMP:move:5m9dAQZHxVxMdRjA65AHiK5QarwAaZnejYLqB1PxrirbzDc75kTrZ849WbrzE9MmCrAT4pe2519Cgi6gE8jyiLc9",
+    "date": "2026-12-06",
+    "time": "2026-12-06T21:59:36+00:00",
+    "symbol": "TRUMP",
+    "kind": "team_move",
+    "amount_tokens": 10000000.0,
+    "tx": "5m9dAQZHxVxMdRjA65AHiK5QarwAaZnejYLqB1PxrirbzDc75kTrZ849WbrzE9MmCrAT4pe2519Cgi6gE8jyiLc9",
+    "message": "TRUMP · Team wallet Recebeu 800M TRUMP logo após o mint (lock de 80%) moved 10M TRUMP (3.40% of circulating) to 2JEP…PNme, an address we don't track. Could be custody, a market maker or an exchange."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-05:0",
+    "date": "2026-12-05",
+    "time": "2026-12-05T03:42+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.007929 is at or below the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-04:10",
+    "date": "2026-12-04",
+    "time": "2026-12-04T22:04+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.009338 is within 10% of the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  },
+  {
+    "id": "live:WLFI:loan:2026-12-04:25",
+    "date": "2026-12-04",
+    "time": "2026-12-04T13:47+00:00",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price $0.01011 is within 25% of the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  }
+]

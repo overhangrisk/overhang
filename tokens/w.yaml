@@ -1,0 +1,17 @@
+symbol: W
+name: Wormhole
+chain: unknown
+coingecko_id: wormhole
+defillama_slug: portal
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 04/12/2026 na ampliação da cobertura: valor
+  de mercado acima de US$ 50 mi e ao menos 3% do circulante a liberar em 12 meses). Não conferido com os documentos do projeto;
+  carteiras, empréstimos e stablecoin/recompras ainda não pesquisados. Carteiras do time: nenhum rótulo de time entre os 10
+  maiores no Solscan em 04/12/2026 (PYTH: os rótulos "Stake Custody" são custódia de staking dos usuários).'

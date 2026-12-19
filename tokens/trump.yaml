@@ -1,0 +1,71 @@
+symbol: TRUMP
+name: Official Trump
+card_no: "#3"
+lead: "Every month about 27M TRUMP vest to insiders. That is close to 10% of what trades today."
+chain: solana
+token_address: "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"   # fonte: gettrumpmemes.com via Phantom, Zipmex, DEXTools
+decimals: 6
+coingecko_id: official-trump
+team_wallets:
+  - address: "2RH6rUTPBJ9rUDPpuV9b8z1YL56k1tYU6Uk5ZoaEFFSK"
+    label: "Recebeu 800M TRUMP logo após o mint (lock de 80%)"
+    attribution_source: "Center for American Progress, memo de 05/02/2026 (SolScan)"
+    source_short: "Center for American Progress"
+  - address: "8bHec5JeptUGTwsbC3ycdXrK6uhR7w6hzuPnmzmxJMnv"
+    label: "Carteira principal do time (origem dos envios à OKX em 2026)"
+    attribution_source: "Blockonomi, abr/2026"
+    source_short: "Blockonomi"
+  - address: "xcHFnzWgaw6YG3ZQsoDpEE7hVMChGQKv3paPfaxCPWG"
+    label: "Carteira controlada pelo time"
+    attribution_source: "Coincu, abr/2026"
+    source_short: "Coincu"
+  - address: "Hv1hqPhX3CG6jNu3MzRnfoEV6owPw1mhogtCyY16jPCZ"
+    label: "Intermediária usada nos envios à OKX"
+    attribution_source: "Blockonomi, abr/2026"
+    source_short: "Blockonomi"
+exchange_addresses:
+  - address: "64CuV85HHCydAwxQMoXwZ9HXoyw5qE65NkiJxCtuFErF"
+    label: "OKX hot wallet"
+    attribution_source: "Blockonomi, abr/2026"
+  - address: "FWznbcNXWQuHTawe9RxvQ2LdCENssh12dsznf4RiouN5"
+    label: "Kraken hot wallet"
+    attribution_source: "Solscan public label 'Kraken Hot Wallet'"
+  - address: "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9"
+    label: "Binance 2"
+    attribution_source: "Solscan public label 'Binance 2'"
+  - address: "5VCwKtCXgCJ6kit5FybXjvriW3xELsFDhYrPSqtJNmcD"
+    label: "OKX hot wallet (5VCwK)"
+    attribution_source: "Solscan public label 'OKX Hot Wallet'"
+  - address: "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS"
+    label: "Coinbase 1"
+    attribution_source: "Solscan public label 'Coinbase 1'"
+# Alocações oficiais (gettrumpmemes.com, via StealthEX): grupo 1 = 36% com 3 meses de cliff + 24 meses diários;
+# grupos 2 e 3 = 18% cada com 6 e 12 meses de cliff + 24 meses diários. Grupos menores (8%) ainda não modelados.
+# As fontes reportam ~27-28M/mês em nov-dez/2026; o modelo abaixo dá ~29,6M em 30 dias. Diferença: parcelas de cliff e grupos menores.
+linear_vesting:
+  - start: 2025-04-17
+    end: 2027-04-17
+    total: 360000000
+    cadence: daily
+    recipients: ["Creators & CIC Digital"]
+    source: "gettrumpmemes.com (via StealthEX)"
+  - start: 2025-07-17
+    end: 2027-07-17
+    total: 180000000
+    cadence: daily
+    recipients: ["Creators & CIC Digital"]
+    source: "gettrumpmemes.com (via StealthEX)"
+  - start: 2026-01-17
+    end: 2028-01-17
+    total: 180000000
+    cadence: daily
+    recipients: ["Creators & CIC Digital"]
+    source: "gettrumpmemes.com (via StealthEX)"
+manual_events:
+  - date: 2026-10-03
+    kind: large_holdings
+    amount_tokens: 718000000
+    text: "Held by team wallets (Oct 3). 81.9M sent to exchanges in 8 months; sales not confirmed."
+    source: "EmberCN, Forbes"
+has_buyback: false
+notes: "Tesouraria de recompra de US$200M noticiada em out/2025 (Bloomberg); nenhum lançamento encontrado até 02/12/2026."

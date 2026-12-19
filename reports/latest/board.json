@@ -1,0 +1,3487 @@
+{
+  "as_of": "2026-12-19",
+  "tokens": [
+    {
+      "symbol": "ONDO",
+      "name": "Ondo Finance",
+      "overall": "HIGH",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": "1.71B ONDO, about 35% of circulating, unlocks Jan 17. More than half goes to the team and private investors.",
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ONDO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "HIGH",
+          "headline": "18.9%",
+          "text": "Of circulating: 918M ONDO unlock in the next 30 days to Private Sales, Protocol Development."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "SOSO",
+      "name": "SoSoValue",
+      "overall": "HIGH",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by SOSO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "HIGH",
+          "headline": "5.2%",
+          "text": "Of circulating: 19M SOSO unlock in the next 30 days to Core Contributors, Investors, Partners. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "overall": "HIGH",
+      "as_of": "2026-12-19",
+      "card_no": "#3",
+      "card_url": null,
+      "card_published": null,
+      "lead": "Every month about 27M TRUMP vest to insiders. That is close to 10% of what trades today.",
+      "coverage": "full",
+      "sources": "Sources: Blockonomi, Center for American Progress, Coincu, CoinGecko, EmberCN, Forbes, gettrumpmemes.com, Helius, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by TRUMP",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No TRUMP-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "MEDIUM",
+          "headline": "718M",
+          "text": "Held by team wallets (Oct 3). 81.9M sent to exchanges in 8 months; sales not confirmed."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "HIGH",
+          "headline": "8.0%",
+          "text": "Of circulating: 29.6M TRUMP unlock in the next 30 days to Creators & CIC Digital. Vesting runs to 2028."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No issuer stablecoin and no buyback program."
+        }
+      ]
+    },
+    {
+      "symbol": "WLFI",
+      "name": "World Liberty Financial",
+      "overall": "HIGH",
+      "as_of": "2026-12-19",
+      "card_no": "#1",
+      "card_url": "/wlfi",
+      "card_published": "2026-12-02",
+      "lead": "WLF repaid its own WLFI-backed debt. The risk moved to a related company.",
+      "coverage": "full",
+      "sources": "Sources: Citation Needed, Decrypt, DefiLlama, Etherscan, KuCoin News, The Block, TokenPost, WLF docs, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by WLFI",
+          "level": "HIGH",
+          "headline": "$31M",
+          "text": "Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28\u201329."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "HIGH",
+          "headline": "$20M",
+          "text": "$20M of crypto sold at a loss Nov 27\u201328. 4.99B WLFI back in the main multisig Dec 1."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No scheduled unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "MEDIUM",
+          "headline": "$1.00",
+          "text": "Low of $0.94 on Nov 28, now near $1. Supply down ~14% since Nov 23."
+        }
+      ]
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "overall": "MEDIUM",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": "Team tokens keep vesting. Buybacks are approved but stay off until USDe reaches $7.5B.",
+      "coverage": "full",
+      "sources": "Sources: Arkham, CoinGecko, DefiLlama, Lookonchain, Etherscan.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ENA",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No ENA-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "LOW",
+          "headline": "14.2M",
+          "text": "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.7%",
+          "text": "Of circulating: 93.8M ENA unlock in the next 30 days to Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "LOW",
+          "headline": "$1.00",
+          "text": "Near $1 now. Supply history building. Buybacks stay off until USDe hits $7.5B."
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "overall": "MEDIUM",
+      "as_of": "2026-12-19",
+      "card_no": "#2",
+      "card_url": null,
+      "card_published": null,
+      "lead": "A team and investor unlock lands Dec 11. The buybacks that absorb it fell 42% in November.",
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, conferido em 04/12/2026, DefiLlama, dia pelo modelo do DefiLlama, a confirmar, Lookonchain, Solscan, TokenPost, Helius.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by PUMP",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No PUMP-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "LOW",
+          "headline": "238B",
+          "text": "No notable moves from tracked team wallets in 30 days."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.0%",
+          "text": "Of circulating: 6.88B PUMP unlock in the next 30 days to Existing Investors, Team."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "MEDIUM",
+          "headline": "$16.7M",
+          "text": "No project stablecoin. Bought back in November, vs $29M the month before."
+        }
+      ]
+    },
+    {
+      "symbol": "WET",
+      "name": "HumidiFi",
+      "overall": "MEDIUM",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": "A Foundation and Labs unlock worth 62% of the float is scheduled; the vesting pools were still full on Dec 5.",
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, DefiLlama, Solscan, Helius.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by WET",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No WET-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "MEDIUM",
+          "headline": "81.1M",
+          "text": "Held by tracked team wallets, 35.3% of circulating. No lock found. Coverage is partial: 2 tracked wallets."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "0.0%",
+          "text": "Of circulating: 0 WET unlock in the next 30 days to recipients not listed."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No issuer stablecoin and no buyback program."
+        }
+      ]
+    },
+    {
+      "symbol": "2Z",
+      "name": "DoubleZero",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by 2Z",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.3%",
+          "text": "Of circulating: 125M 2Z unlock in the next 30 days to Builders, Institutions, Jump Crypto, Malbec Labs, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "APT",
+      "name": "Aptos",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by APT",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ARB",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.3%",
+          "text": "Of circulating: 92.6M ARB unlock in the next 30 days to Investors, Team, Contributors & Advisors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ARKM",
+      "name": "Arkham",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ARKM",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.3%",
+          "text": "Of circulating: 9.72M ARKM unlock in the next 30 days to Advisors, Core Contributors, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ASTER",
+      "name": "Aster",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ASTER",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.4%",
+          "text": "Of circulating: 9.86M ASTER unlock in the next 30 days to Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ATH",
+      "name": "Aethir",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ATH",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.1%",
+          "text": "Of circulating: 428M ATH unlock in the next 30 days to Advisors, Investors, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by AVAX",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.0%",
+          "text": "Of circulating: 0 AVAX unlock in the next 30 days to recipients not listed. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "CAP",
+      "name": "Cap",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by CAP",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.0%",
+          "text": "Of circulating: 0 CAP unlock in the next 30 days to recipients not listed. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "CC",
+      "name": "Canton",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by CC",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "DBR",
+      "name": "deBridge",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by DBR",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.8%",
+          "text": "Of circulating: 247M DBR unlock in the next 30 days to Core Contributors, Strategic Partners. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "EDGE",
+      "name": "edgeX",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by EDGE",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "EIGEN",
+      "name": "EigenCloud",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by EIGEN",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.4%",
+          "text": "Of circulating: 36.8M EIGEN unlock in the next 30 days to Early Contributors, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ETHFI",
+      "name": "Ether.fi",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ETHFI",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.4%",
+          "text": "Of circulating: 4.35M ETHFI unlock in the next 30 days to Core Contributors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by FF",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.8%",
+          "text": "Of circulating: 68.1M FF unlock in the next 30 days to Core Team & Early Contributors, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by FIL",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "GRASS",
+      "name": "Grass",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by GRASS",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by IOTA",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.1%",
+          "text": "Of circulating: 5.61M IOTA unlock in the next 30 days to IOTA Foundation. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "JTO",
+      "name": "Jito",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by JTO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by KMNO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.6%",
+          "text": "Of circulating: 226M KMNO unlock in the next 30 days to Core Contributors, Key Stakeholders & Advisors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "KNTQ",
+      "name": "Kinetiq",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by KNTQ",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.4%",
+          "text": "Of circulating: 12.9M KNTQ unlock in the next 30 days to Core Contributors, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "M",
+      "name": "MemeCore",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, DefiLlama, ZachXBT, Etherscan.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by M",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No M-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "9.31M",
+          "text": "Not enough history yet to compare 30-day moves."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.9%",
+          "text": "Of circulating: 20.1M M unlock in the next 30 days to Investors, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "MET",
+      "name": "Meteora",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by MET",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.4%",
+          "text": "Of circulating: 2.5M MET unlock in the next 30 days to Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "MON",
+      "name": "Monad",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by MON",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No MON-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.6%",
+          "text": "Of circulating: 939M MON unlock in the next 30 days to Category Labs Treasury, Investors, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, DefiLlama, Etherscan.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by MORPHO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "LOW",
+          "headline": "73.9M",
+          "text": "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "0.5%",
+          "text": "Of circulating: 3.21M MORPHO unlock in the next 30 days to Contributors, Strategic Partners. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "PEAQ",
+      "name": "peaq",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by PEAQ",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.6%",
+          "text": "Of circulating: 41.7M PEAQ unlock in the next 30 days to Core Contributors and EOT Labs, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by PENGU",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.1%",
+          "text": "Of circulating: 713M PENGU unlock in the next 30 days to Company, Current & Future Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "PLUME",
+      "name": "Plume",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by PLUME",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.6%",
+          "text": "Of circulating: 113M PLUME unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "PYTH",
+      "name": "Pyth Network",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by PYTH",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "0.0%",
+          "text": "Of circulating: 0 PYTH unlock in the next 30 days to recipients not listed."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "RED",
+      "name": "RedStone",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by RED",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.7%",
+          "text": "Of circulating: 22.8M RED unlock in the next 30 days to Core Contributors, Early Backers. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "S",
+      "name": "Sonic",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by S",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "SAFE",
+      "name": "Safe",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by SAFE",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "SEI",
+      "name": "Sei",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by SEI",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.6%",
+          "text": "Of circulating: 106M SEI unlock in the next 30 days to Private Sale, Strategic Allocation, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "STABLE",
+      "name": "Stable",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "full",
+      "sources": "Sources: Stable whitepaper v2.0, CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by STABLE",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No STABLE-backed loans by the issuer found in public sources."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No scheduled unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No issuer stablecoin and no buyback program."
+        }
+      ]
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by STRK",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.6%",
+          "text": "Of circulating: 208M STRK unlock in the next 30 days to Donations, Early Contributors, Foundation Strategic Reserves, Foundation Treasury, Grants including Development Partners, Investors, Starkware. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "TIA",
+      "name": "Celestia",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by TIA",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "TON",
+      "name": "Toncoin",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: DefiLlama, CoinGecko.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by TON",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "None",
+          "text": "No team or investor unlocks in the next 12 months."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by VVV",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "LOW",
+          "headline": "0.6%",
+          "text": "Of circulating: 308K VVV unlock in the next 30 days to Team."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "W",
+      "name": "Wormhole",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by W",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.5%",
+          "text": "Of circulating: 101M W unlock in the next 30 days to Core Contributors, Ecosystem & Incubation, Guardian Nodes, Strategic Network Participants. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "WAL",
+      "name": "Walrus",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by WAL",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.0%",
+          "text": "Of circulating: 28.3M WAL unlock in the next 30 days to Early Contributor, Mysten Labs. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "full",
+      "sources": "Sources: CoinGecko, DefiLlama, Etherscan.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by WLD",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "LOW",
+          "headline": "1.18B",
+          "text": "No notable moves from tracked team wallets in 30 days. Coverage is partial: 1 tracked wallet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.0%",
+          "text": "Of circulating: 38.3M WLD unlock in the next 30 days to Initial Development Team, Investors. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "XDC",
+      "name": "XDC Network",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by XDC",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.2%",
+          "text": "Of circulating: 441M XDC unlock in the next 30 days to Founders and Team."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "XPL",
+      "name": "Plasma",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by XPL",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "2.8%",
+          "text": "Of circulating: 139M XPL unlock in the next 30 days to Investors, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ZK",
+      "name": "ZKsync",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": null,
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ZK",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "1.5%",
+          "text": "Of circulating: 173M ZK unlock in the next 30 days to Investors, Team. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    },
+    {
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "overall": "UNKNOWN",
+      "as_of": "2026-12-19",
+      "card_no": null,
+      "card_url": null,
+      "card_published": null,
+      "lead": "About 6% of circulating ZRO unlocks to partners and the team every month, through May 2027.",
+      "coverage": "unlocks_only",
+      "sources": "Sources: CoinGecko, DefiLlama.",
+      "signals": [
+        {
+          "key": "loans",
+          "name": "Loans backed by ZRO",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        },
+        {
+          "key": "treasury",
+          "name": "Treasury and team wallets",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Team wallets not mapped yet."
+        },
+        {
+          "key": "unlocks",
+          "name": "Unlocks and vesting",
+          "level": "MEDIUM",
+          "headline": "3.6%",
+          "text": "Of circulating: 23.6M ZRO unlock in the next 30 days to Core Contributors, Strategic Partners. Vesting runs to 2027."
+        },
+        {
+          "key": "stable_buyback",
+          "name": "Stablecoin and buybacks",
+          "level": "UNKNOWN",
+          "headline": "n/a",
+          "text": "Not reviewed yet."
+        }
+      ]
+    }
+  ],
+  "track": {
+    "start": "2026-12-02",
+    "as_of": "2026-12-19",
+    "tokens": [
+      {
+        "symbol": "ONDO",
+        "name": "Ondo Finance",
+        "overall": "HIGH",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.27619539870000004
+        },
+        "price_now": 0.22203557200000001,
+        "change_since_first_pct": -19.609242932691917,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.27619539870000004,
+            "price_change_pct": -19.609242932691917
+          },
+          {
+            "level": "HIGH",
+            "since": "2026-12-19",
+            "price_since": 0.22203557200000001,
+            "price_change_pct": 0.0
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "SOSO",
+        "name": "SoSoValue",
+        "overall": "HIGH",
+        "first": {
+          "date": "2026-12-04",
+          "level": "HIGH",
+          "price": 0.24627942000000003
+        },
+        "price_now": 0.24142121600000002,
+        "change_since_first_pct": -1.9726390455199194,
+        "periods": [
+          {
+            "level": "HIGH",
+            "since": "2026-12-04",
+            "price_since": 0.24627942000000003,
+            "price_change_pct": -1.9726390455199194
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "overall": "HIGH",
+        "first": {
+          "date": "2026-12-02",
+          "level": "HIGH",
+          "price": 0.7750610400000001
+        },
+        "price_now": 0.791114142,
+        "change_since_first_pct": 2.0712048692319573,
+        "periods": [
+          {
+            "level": "HIGH",
+            "since": "2026-12-02",
+            "price_since": 0.7750610400000001,
+            "price_change_pct": 2.0712048692319573
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "overall": "HIGH",
+        "first": {
+          "date": "2026-12-02",
+          "level": "HIGH",
+          "price": 0.01299712895
+        },
+        "price_now": 0.00726262168,
+        "change_since_first_pct": -44.12133858224128,
+        "periods": [
+          {
+            "level": "HIGH",
+            "since": "2026-12-02",
+            "price_since": 0.01299712895,
+            "price_change_pct": -44.12133858224128
+          }
+        ],
+        "card": {
+          "no": "#1",
+          "date": "2026-12-02",
+          "level": "HIGH",
+          "price": 0.01299712895,
+          "price_change_pct": -44.12133858224128
+        },
+        "days_tracked": 18
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "overall": "MEDIUM",
+        "first": {
+          "date": "2026-12-02",
+          "level": "MEDIUM",
+          "price": 0.10450339770000001
+        },
+        "price_now": 0.1267461384,
+        "change_since_first_pct": 21.284227297424984,
+        "periods": [
+          {
+            "level": "MEDIUM",
+            "since": "2026-12-02",
+            "price_since": 0.10450339770000001,
+            "price_change_pct": 21.284227297424984
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "overall": "MEDIUM",
+        "first": {
+          "date": "2026-12-02",
+          "level": "MEDIUM",
+          "price": 0.00282158175
+        },
+        "price_now": 0.00285888286,
+        "change_since_first_pct": 1.3219928857280072,
+        "periods": [
+          {
+            "level": "MEDIUM",
+            "since": "2026-12-02",
+            "price_since": 0.00282158175,
+            "price_change_pct": 1.3219928857280072
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "WET",
+        "name": "HumidiFi",
+        "overall": "MEDIUM",
+        "first": {
+          "date": "2026-12-02",
+          "level": "HIGH",
+          "price": 0.0360853083
+        },
+        "price_now": 0.03258087230000001,
+        "change_since_first_pct": -9.711531271578444,
+        "periods": [
+          {
+            "level": "HIGH",
+            "since": "2026-12-02",
+            "price_since": 0.0360853083,
+            "price_change_pct": -9.9016395267988
+          },
+          {
+            "level": "MEDIUM",
+            "since": "2026-12-10",
+            "price_since": 0.032512271149999994,
+            "price_change_pct": 0.21100079315750087
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "2Z",
+        "name": "DoubleZero",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.014089529580000001
+        },
+        "price_now": 0.01336310398,
+        "change_since_first_pct": -5.155783206780429,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.014089529580000001,
+            "price_change_pct": -5.155783206780429
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "APT",
+        "name": "Aptos",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.37609870425
+        },
+        "price_now": 0.37747046500000003,
+        "change_since_first_pct": 0.3647342398415132,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.37609870425,
+            "price_change_pct": 0.3647342398415132
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.116258574
+        },
+        "price_now": 0.11036414829999999,
+        "change_since_first_pct": -5.070099776038894,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.116258574,
+            "price_change_pct": -5.070099776038894
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "ARKM",
+        "name": "Arkham",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.06443
+        },
+        "price_now": 0.0616,
+        "change_since_first_pct": -4.392363805680577,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.06443,
+            "price_change_pct": -4.392363805680577
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.39795007000000004
+        },
+        "price_now": 0.41179504600000005,
+        "change_since_first_pct": 3.479073643585484,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.39795007000000004,
+            "price_change_pct": 3.479073643585484
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "ATH",
+        "name": "Aethir",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0030338075600000003
+        },
+        "price_now": 0.00272847943,
+        "change_since_first_pct": -10.064189107630828,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0030338075600000003,
+            "price_change_pct": -10.064189107630828
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 6.3844
+        },
+        "price_now": 6.139953070000001,
+        "change_since_first_pct": -3.8288160202994748,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 6.3844,
+            "price_change_pct": -3.8288160202994748
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "CAP",
+        "name": "Cap",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.089396
+        },
+        "price_now": 0.0915522012,
+        "change_since_first_pct": 2.4119660834936774,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.089396,
+            "price_change_pct": 2.4119660834936774
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0713364276
+        },
+        "price_now": 0.0779522726,
+        "change_since_first_pct": 9.27414677546874,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0713364276,
+            "price_change_pct": 9.27414677546874
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "DBR",
+        "name": "deBridge",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.01241
+        },
+        "price_now": 0.0143193958,
+        "change_since_first_pct": 15.385945205479468,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.01241,
+            "price_change_pct": 15.385945205479468
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "EDGE",
+        "name": "edgeX",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.1951
+        },
+        "price_now": 0.1961912448495951,
+        "change_since_first_pct": 0.55932590958232,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.1951,
+            "price_change_pct": 0.55932590958232
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "EIGEN",
+        "name": "EigenCloud",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.10387416000000001
+        },
+        "price_now": 0.08133976400000001,
+        "change_since_first_pct": -21.693938126671732,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.10387416000000001,
+            "price_change_pct": -21.693938126671732
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "ETHFI",
+        "name": "Ether.fi",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.40155314400000003
+        },
+        "price_now": 0.385264693,
+        "change_since_first_pct": -4.056362462449059,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.40155314400000003,
+            "price_change_pct": -4.056362462449059
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.0819107679
+        },
+        "price_now": 0.0545695886,
+        "change_since_first_pct": -33.37922473560402,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.0819107679,
+            "price_change_pct": -33.37922473560402
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.4518846
+        },
+        "price_now": 0.46515553000000004,
+        "change_since_first_pct": 2.936796252848639,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.4518846,
+            "price_change_pct": 2.936796252848639
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "GRASS",
+        "name": "Grass",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.289306008
+        },
+        "price_now": 0.31966327400000005,
+        "change_since_first_pct": 10.493133623412355,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.289306008,
+            "price_change_pct": 10.493133623412355
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0287408592
+        },
+        "price_now": 0.0254511522,
+        "change_since_first_pct": -11.44609831288551,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0287408592,
+            "price_change_pct": -11.44609831288551
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "JTO",
+        "name": "Jito",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.18357501599999998
+        },
+        "price_now": 0.15847787400000002,
+        "change_since_first_pct": -13.671327693088674,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.18357501599999998,
+            "price_change_pct": -13.671327693088674
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "KMNO",
+        "name": "Kamino",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.020821644
+        },
+        "price_now": 0.017237235000000004,
+        "change_since_first_pct": -17.214822230175464,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.020821644,
+            "price_change_pct": -17.214822230175464
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "KNTQ",
+        "name": "Kinetiq",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.21316
+        },
+        "price_now": 0.2209960046957787,
+        "change_since_first_pct": 3.6761140438068773,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.21316,
+            "price_change_pct": 3.6761140438068773
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.7257162059507368
+        },
+        "price_now": 0.577609997067005,
+        "change_since_first_pct": -20.408281869591537,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.7257162059507368,
+            "price_change_pct": -20.408281869591537
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "MET",
+        "name": "Meteora",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.1497
+        },
+        "price_now": 0.172172498,
+        "change_since_first_pct": 15.011688710754845,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.1497,
+            "price_change_pct": 15.011688710754845
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "MON",
+        "name": "Monad",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.00915981138
+        },
+        "price_now": 0.008788724235,
+        "change_since_first_pct": -4.05125312744159,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.00915981138,
+            "price_change_pct": -4.05125312744159
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 1.62049518
+        },
+        "price_now": 1.72572202,
+        "change_since_first_pct": 6.493499104391054,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 1.62049518,
+            "price_change_pct": 6.493499104391054
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "PEAQ",
+        "name": "peaq",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.020126896
+        },
+        "price_now": 0.01771557347480315,
+        "change_since_first_pct": -11.980598126988129,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.020126896,
+            "price_change_pct": -11.980598126988129
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0037840743
+        },
+        "price_now": 0.003414,
+        "change_since_first_pct": -9.779784186584283,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0037840743,
+            "price_change_pct": -9.779784186584283
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "PLUME",
+        "name": "Plume",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.00941
+        },
+        "price_now": 0.0086086249,
+        "change_since_first_pct": -8.516207226354933,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.00941,
+            "price_change_pct": -8.516207226354933
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.04278430800000001
+        },
+        "price_now": 0.044067366000000004,
+        "change_since_first_pct": 2.998898568138575,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.04278430800000001,
+            "price_change_pct": 2.998898568138575
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "RED",
+        "name": "RedStone",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.086056039175
+        },
+        "price_now": 0.078741688,
+        "change_since_first_pct": -8.499521062229965,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.086056039175,
+            "price_change_pct": -8.499521062229965
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "S",
+        "name": "Sonic",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0269413838
+        },
+        "price_now": 0.0261556305,
+        "change_since_first_pct": -2.9165291056801657,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0269413838,
+            "price_change_pct": -2.9165291056801657
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "SAFE",
+        "name": "Safe",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.07227591900000001
+        },
+        "price_now": 0.05728913693228434,
+        "change_since_first_pct": -20.73551229105184,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.07227591900000001,
+            "price_change_pct": -20.73551229105184
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "SEI",
+        "name": "Sei",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.035197359600000006
+        },
+        "price_now": 0.0313068158,
+        "change_since_first_pct": -11.053510388887256,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.035197359600000006,
+            "price_change_pct": -11.053510388887256
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "STABLE",
+        "name": "Stable",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.02269176045
+        },
+        "price_now": 0.012142507890000001,
+        "change_since_first_pct": -46.48935274653845,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.02269176045,
+            "price_change_pct": -46.48935274653845
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.0249597621
+        },
+        "price_now": 0.0459110007,
+        "change_since_first_pct": 83.94005726520928,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.0249597621,
+            "price_change_pct": 83.94005726520928
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "TIA",
+        "name": "Celestia",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.3256890310720573
+        },
+        "price_now": 0.255610708,
+        "change_since_first_pct": -21.516942968998165,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.3256890310720573,
+            "price_change_pct": -21.516942968998165
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "TON",
+        "name": "Toncoin",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.9289873500000001
+        },
+        "price_now": 0.76143612,
+        "change_since_first_pct": -18.035900058273135,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.9289873500000001,
+            "price_change_pct": -18.035900058273135
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 23.0
+        },
+        "price_now": 28.2091098,
+        "change_since_first_pct": 22.64830347826088,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 23.0,
+            "price_change_pct": 22.64830347826088
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "W",
+        "name": "Wormhole",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.00799209675
+        },
+        "price_now": 0.00689089696,
+        "change_since_first_pct": -13.77860934929247,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.00799209675,
+            "price_change_pct": -13.77860934929247
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "WAL",
+        "name": "Walrus",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.02149301125
+        },
+        "price_now": 0.0213470968,
+        "change_since_first_pct": -0.6788925400111112,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.02149301125,
+            "price_change_pct": -0.6788925400111112
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.21731712
+        },
+        "price_now": 0.25969884070000004,
+        "change_since_first_pct": 19.502246624656184,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.21731712,
+            "price_change_pct": 19.502246624656184
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.02569766549906017
+        },
+        "price_now": 0.024889520010701733,
+        "change_since_first_pct": -3.144820639010937,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.02569766549906017,
+            "price_change_pct": -3.144820639010937
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "XPL",
+        "name": "Plasma",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "UNKNOWN",
+          "price": 0.045434957100000006
+        },
+        "price_now": 0.0259208044,
+        "change_since_first_pct": -42.949644823148745,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-02",
+            "price_since": 0.045434957100000006,
+            "price_change_pct": -42.949644823148745
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      },
+      {
+        "symbol": "ZK",
+        "name": "ZKsync",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-04",
+          "level": "UNKNOWN",
+          "price": 0.0053979735
+        },
+        "price_now": 0.0062693572400000005,
+        "change_since_first_pct": 16.14279395776952,
+        "periods": [
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-04",
+            "price_since": 0.0053979735,
+            "price_change_pct": 16.14279395776952
+          }
+        ],
+        "card": null,
+        "days_tracked": 16
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "overall": "UNKNOWN",
+        "first": {
+          "date": "2026-12-02",
+          "level": "HIGH",
+          "price": 1.067107236
+        },
+        "price_now": 0.72573138,
+        "change_since_first_pct": -31.990773230967008,
+        "periods": [
+          {
+            "level": "HIGH",
+            "since": "2026-12-02",
+            "price_since": 1.067107236,
+            "price_change_pct": -33.51892452165885
+          },
+          {
+            "level": "UNKNOWN",
+            "since": "2026-12-07",
+            "price_since": 0.709424367,
+            "price_change_pct": 2.2986260070201547
+          }
+        ],
+        "card": null,
+        "days_tracked": 18
+      }
+    ]
+  },
+  "contributors": {
+    "as_of": "2026-12-19",
+    "points": {
+      "team_wallet": 50,
+      "loan": 50,
+      "exchange_deposit": 30,
+      "unlock_schedule": 30,
+      "card_error": 20,
+      "other": 10
+    },
+    "kinds": {
+      "team_wallet": "Team or treasury wallet",
+      "loan": "Token-backed loan",
+      "exchange_deposit": "Exchange deposit address",
+      "unlock_schedule": "Unlock schedule",
+      "card_error": "Error in a card or the board",
+      "other": "Other"
+    },
+    "leaders": [],
+    "recent": []
+  },
+  "receipts": [
+    {
+      "date": "2026-12-17",
+      "symbol": "ZK",
+      "name": "ZKsync",
+      "amount": 173038250.0,
+      "pct_circ": 1.5237031511593935,
+      "insider": false,
+      "price_before": 0.005463,
+      "price_after": 0.0062693572400000005,
+      "after_days": 2,
+      "complete": false,
+      "price_change_pct": 14.7603375434743,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "amount": 92645833.33333325,
+      "pct_circ": 1.3239525184296699,
+      "insider": false,
+      "price_before": 0.09728285385,
+      "price_after": 0.11036414829999999,
+      "after_days": 3,
+      "complete": false,
+      "price_change_pct": 13.446659850429521,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "amount": 226356430.82608694,
+      "pct_circ": 2.863152270354614,
+      "insider": false,
+      "price_before": 0.0381882203,
+      "price_after": 0.0459110007,
+      "after_days": 5,
+      "complete": false,
+      "price_change_pct": 20.222938747423136,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-13",
+      "symbol": "SEI",
+      "name": "Sei",
+      "amount": 119861110.0,
+      "pct_circ": 1.7830752527293694,
+      "insider": false,
+      "price_before": 0.029284178,
+      "price_after": 0.0313068158,
+      "after_days": 6,
+      "complete": false,
+      "price_change_pct": 6.90693042502335,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "APT",
+      "name": "Aptos",
+      "amount": 4543477.998058334,
+      "pct_circ": 0.510353572324973,
+      "insider": false,
+      "price_before": 0.34179175225,
+      "price_after": 0.37747046500000003,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": 10.438728411416776,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "amount": 6875000000.0,
+      "pct_circ": 1.9644571744869117,
+      "insider": false,
+      "price_before": 0.00248563215,
+      "price_after": 0.002647244,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": 6.501840990429741,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "W",
+      "name": "Wormhole",
+      "amount": 50411392.40506327,
+      "pct_circ": 0.7320512863187424,
+      "insider": false,
+      "price_before": 0.0073364034,
+      "price_after": 0.007067697187499999,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": -3.662642276459349,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "WET",
+      "name": "HumidiFi",
+      "amount": 192500000.0,
+      "pct_circ": 83.69565217391305,
+      "insider": false,
+      "price_before": 0.0305158734,
+      "price_after": 0.0293532625,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": -3.809856217321961,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "IOTA",
+      "name": "IOTA",
+      "amount": 12328168.846357256,
+      "pct_circ": 0.2582310465730093,
+      "insider": false,
+      "price_before": 0.027601632699999996,
+      "price_after": 0.023778342,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": -13.85168312887518,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "JTO",
+      "name": "Jito",
+      "amount": 599545.2130970359,
+      "pct_circ": 0.10869823771540818,
+      "insider": false,
+      "price_before": 0.18357501599999998,
+      "price_after": 0.15151813600000003,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": -17.462550568428092,
+      "team_moves": 0,
+      "team_move_ids": []
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "JTO",
+      "name": "Jito",
+      "amount": 599545.2130970359,
+      "pct_circ": 0.1087711310015888,
+      "insider": false,
+      "price_before": null,
+      "price_after": 0.1505847145,
+      "after_days": 7,
+      "complete": true,
+      "price_change_pct": null,
+      "team_moves": 0,
+      "team_move_ids": []
+    }
+  ]
+}
