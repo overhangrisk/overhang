@@ -1,0 +1,17 @@
+symbol: ARB
+name: Arbitrum
+chain: arbitrum
+coingecko_id: arbitrum
+unlock_day: 16
+unlock_day_source: 'Arbitrum Foundation: parcelas mensais de team e investidores no dia 16 desde 16/03/2024 (CoinDesk, Crypto Daily dez/2026); conferido em 03/12/2026'
+defillama_slug: arbitrum-foundation
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 02/12/2026 para o calendário). Não
+  conferido com os documentos do projeto; carteiras, empréstimos e stablecoin/recompras ainda não pesquisados.

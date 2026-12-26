@@ -1,0 +1,21 @@
+symbol: ZRO
+name: LayerZero
+lead: About 6% of circulating ZRO unlocks to partners and the team every month, through May 2027.
+chain: ethereum
+coingecko_id: layerzero
+defillama_slug: layerzero
+unlock_day: 20
+unlock_day_source: Tokenomist e DefiLlama (parcela de 20/nov/2026); conferido em 02/12/2026
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks pelo DefiLlama, conferidos em 02/12/2026: parcela mensal no dia 20 para Strategic Partners e Core
+  Contributors (~23,3M ZRO em 20/nov segundo a Tokenomist, 5,82% do circulante). LayerZero (blog ''The ZRO Token'',
+  jun/2026): recompra de 50M dos parceiros, 183M da Foundation travados até o mainnet do Zero, contribuidores com
+  cronograma individual mais lento, investidores (fora um vendedor) venderam em média 3,0M ZRO/mês. Votação de fee
+  switch prevista para dez/2026 (AltcoinBuzz). Carteiras, empréstimos e recompras ainda não pesquisados.'

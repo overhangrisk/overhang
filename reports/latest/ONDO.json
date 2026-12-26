@@ -1,0 +1,200 @@
+{
+  "card": {
+    "symbol": "ONDO",
+    "name": "Ondo Finance",
+    "as_of": "2026-12-26",
+    "overall": "HIGH",
+    "lead": "1.71B ONDO, about 35% of circulating, unlocks Jan 17. More than half goes to the team and private investors.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "HIGH",
+        "headline": "18.9%",
+        "text": "Of circulating: 918M ONDO unlock in the next 30 days to Private Sales, Protocol Development.",
+        "inputs": {
+          "amount_30d": 918049208.8000001,
+          "circulating": 4869330647.0,
+          "pct": 18.853704
+        },
+        "sources": [
+          "DefiLlama unlocks (ondo-finance)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by ONDO",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "ONDO",
+    "as_of": "2026-12-26",
+    "price": {
+      "value": 0.1551104848,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:ondo-finance",
+      "fetched_at": "2026-12-26T11:19:30.169984Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 4869330647.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
+      "fetched_at": "2026-12-26T11:19:30.671826Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 918049208.8000001,
+      "items": [
+        {
+          "date": "2026-12-26..2027-01-25",
+          "amount": 660000000.0,
+          "recipients": [
+            "Protocol Development"
+          ],
+          "type": "defillama"
+        },
+        {
+          "date": "2026-12-26..2027-01-25",
+          "amount": 258049208.80000007,
+          "recipients": [
+            "Private Sales"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (ondo-finance)"
+      ],
+      "recurring": false,
+      "schedule_end": "2027-01-18",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "ondo-finance",
+      "all_amount": 1710101379.6400003
+    },
+    "v2": {
+      "symbol": "ONDO",
+      "as_of": "2026-12-26",
+      "price": 0.1551104848,
+      "circulating": 4869330647.0,
+      "volume_avg_usd_30d": 87890498.0617184,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 918049208.8000001,
+      "insider_tokens_30d_incl_mixed": 918049208.8000001,
+      "notes": [],
+      "days_to_absorb": 1.62,
+      "days_to_absorb_incl_mixed": 1.62,
+      "gross_issuance_tokens_30d": 1710101379.6400003,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 35.12
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "ONDO",
+    "ov": "HIGH",
+    "sub": "Ondo Finance, public data and reporting as of Dec 26, 2026",
+    "lead": "1.71B ONDO, about 35% of circulating, unlocks Jan 17. More than half goes to the team and private investors.",
+    "rows": [
+      [
+        "18.9%",
+        "Unlocks and vesting",
+        "HIGH",
+        "Of circulating: 918M ONDO unlock in the next 30 days to Private Sales, Protocol Development."
+      ],
+      [
+        "n/a",
+        "Loans backed by ONDO",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

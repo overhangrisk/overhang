@@ -1,0 +1,12 @@
+symbol: BTW
+name: Bitway
+chain: TODO
+token_address: TODO
+coingecko_id: TODO
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: Esqueleto. Preencher endereço, coingecko_id, cronograma de unlocks e carteiras
+  do time, sempre com fonte.
