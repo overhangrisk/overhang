@@ -1,0 +1,48 @@
+name: hourly-watch
+on:
+  schedule:
+    - cron: "23 * * * *"     # de hora em hora, no minuto 23
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: hourly-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Vigiar carteiras do time e empréstimos
+        env:
+          HELIUS_API_KEY: ${{ secrets.HELIUS_API_KEY }}
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          COINGECKO_DEMO_KEY: ${{ secrets.COINGECKO_DEMO_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m overhang watch
+      - name: Guardar alertas do vigia
+        run: |
+          git config user.name "overhang-bot"
+          git config user.email "contact@overhangrisk.com"
+          git add data/alerts_live.json data/watch_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "watch: $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi
+      - name: Publicar alertas no site
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        if: ${{ env.CF_API_TOKEN != '' }}
+        run: |
+          python -m overhang alerts-merged --out out/alerts_merged.json
+          curl -sf -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/1bac2cb30ba83871656070c30696d336/storage/kv/namespaces/84b1fc6a19354419892884f037b0aba7/values/alerts" \
+            -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \
+            --data-binary @out/alerts_merged.json > /dev/null && echo "alertas publicados"

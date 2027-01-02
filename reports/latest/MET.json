@@ -1,0 +1,192 @@
+{
+  "card": {
+    "symbol": "MET",
+    "name": "Meteora",
+    "as_of": "2027-01-02",
+    "overall": "UNKNOWN",
+    "lead": "Unlocks and vesting: Of circulating: 2.5M MET unlock in the next 30 days to Team. Vesting runs to 2028.",
+    "signals": [
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "MEDIUM",
+        "headline": "0.4%",
+        "text": "Of circulating: 2.5M MET unlock in the next 30 days to Team. Vesting runs to 2028.",
+        "inputs": {
+          "amount_30d": 2498825.020404607,
+          "circulating": 579066704.409788,
+          "pct": 0.431526
+        },
+        "sources": [
+          "DefiLlama unlocks (meteora)",
+          "CoinGecko"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by MET",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "loans: ainda n\u00e3o pesquisado para este token"
+        ]
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Team wallets not mapped yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "treasury: nenhuma carteira do time cadastrada no YAML"
+        ]
+      },
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "UNKNOWN",
+        "headline": "n/a",
+        "text": "Not reviewed yet.",
+        "inputs": {},
+        "sources": [],
+        "estimate": false,
+        "needs_review": true,
+        "review_notes": [
+          "stable_buyback: ainda n\u00e3o pesquisado para este token"
+        ]
+      }
+    ],
+    "sources_line": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "unlocks: cronograma do DefiLlama (conferir com os documentos do projeto antes de um card)",
+      "carteiras do time sem endere\u00e7o (TODO): nenhuma cadastrada",
+      "frase de abertura gerada automaticamente: revisar ou escrever `lead` no YAML",
+      "loans: ainda n\u00e3o pesquisado para este token",
+      "treasury: nenhuma carteira do time cadastrada no YAML",
+      "stable_buyback: ainda n\u00e3o pesquisado para este token"
+    ]
+  },
+  "raw": {
+    "symbol": "MET",
+    "as_of": "2027-01-02",
+    "price": {
+      "value": 0.158408094,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:meteora",
+      "fetched_at": "2027-01-02T11:19:12.036267Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 579066704.409788,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/meteora",
+      "fetched_at": "2027-01-02T11:19:12.269419Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": null,
+      "holdings_30d_ago": null,
+      "holdings_30d_ago_source": null,
+      "exchange_outflow_30d": null,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": null,
+      "supply_now": null,
+      "supply_30d_ago": null
+    },
+    "unlocks": {
+      "amount": 2498825.020404607,
+      "items": [
+        {
+          "date": "2027-01-02..2027-02-01",
+          "amount": 2498825.020404607,
+          "recipients": [
+            "Team"
+          ],
+          "type": "defillama"
+        }
+      ],
+      "sources": [
+        "DefiLlama unlocks (meteora)"
+      ],
+      "recurring": true,
+      "schedule_end": "2028-01-02",
+      "any_in_12m": true,
+      "configured": true,
+      "gecko_id": "meteora",
+      "all_amount": 2498825.020404607
+    },
+    "v2": {
+      "symbol": "MET",
+      "as_of": "2027-01-02",
+      "price": 0.158408094,
+      "circulating": 579066704.409788,
+      "volume_avg_usd_30d": 7615629.169196438,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 2498825.020404607,
+      "insider_tokens_30d_incl_mixed": 2498825.020404607,
+      "notes": [],
+      "days_to_absorb": 0.052,
+      "days_to_absorb_incl_mixed": 0.052,
+      "gross_issuance_tokens_30d": 2498825.020404607,
+      "gross_basis": "all groups",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.432
+    }
+  },
+  "payload": {
+    "no": "",
+    "tk": "MET",
+    "ov": "UNKNOWN",
+    "sub": "Meteora, public data and reporting as of Jan 2, 2027",
+    "lead": "Unlocks and vesting: Of circulating: 2.5M MET unlock in the next 30 days to Team. Vesting runs to 2028.",
+    "rows": [
+      [
+        "0.4%",
+        "Unlocks and vesting",
+        "MEDIUM",
+        "Of circulating: 2.5M MET unlock in the next 30 days to Team. Vesting runs to 2028."
+      ],
+      [
+        "n/a",
+        "Loans backed by MET",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ],
+      [
+        "n/a",
+        "Treasury and team wallets",
+        "UNKNOWN",
+        "Team wallets not mapped yet."
+      ],
+      [
+        "n/a",
+        "Stablecoin and buybacks",
+        "UNKNOWN",
+        "Not reviewed yet."
+      ]
+    ],
+    "src": "Sources: CoinGecko, DefiLlama.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

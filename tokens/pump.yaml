@@ -1,0 +1,84 @@
+symbol: PUMP
+name: Pump.fun
+card_no: "#2"
+lead: "A team and investor unlock lands Dec 11. The buybacks that absorb it fell 42% in November."
+chain: solana
+token_address: "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"   # fonte: Blockworks Token Transparency; HashEx
+decimals: 6
+coingecko_id: pump-fun
+team_wallets:
+  - address: "9UcygiamY92yGntGkUkBKi4SdApxkBMZd9QSo6wMC2dN"
+    label: "Pump.fun team-linked wallet (9Ucygi)"
+    attribution_source: "Lookonchain (depositou 11.2B PUMP na Kraken em fev/2026); Crypto Adventure"
+    source_short: "Lookonchain"
+treasury_wallets:
+  - address: "Cfq1ts1iFr1eUWWBm8eFxUzm5R3YA3UvMZznwiShbgZt"
+    label: "Pump.fun: Token Custodian"
+    attribution_source: "Solscan public label 'Pump.fun: Token Custodian'; origem dos 20B PUMP da carteira 9Ucygi"
+    source_short: "Solscan"
+exchange_addresses:
+  - address: "8Zb7J83adBYFECFJ5WxxiLDAWMHev2wRZzyjBJWyZ5vQ"
+    label: "Kraken deposit address usado pelo time"
+    attribution_source: "Lookonchain (11.2B PUMP para a Kraken, fev/2026) + transferência de 11,1999B da 9Ucygi para este endereço na Solscan"
+  - address: "FWznbcNXWQuHTawe9RxvQ2LdCENssh12dsznf4RiouN5"
+    label: "Kraken hot wallet"
+    attribution_source: "Solscan public label 'Kraken Hot Wallet'"
+  - address: "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9"
+    label: "Binance 2"
+    attribution_source: "Solscan public label 'Binance 2'"
+  - address: "5VCwKtCXgCJ6kit5FybXjvriW3xELsFDhYrPSqtJNmcD"
+    label: "OKX hot wallet"
+    attribution_source: "Solscan public label 'OKX Hot Wallet'"
+  - address: "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS"
+    label: "Coinbase 1"
+    attribution_source: "Solscan public label 'Coinbase 1'"
+unlock_events:
+  - date: 2026-12-11
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama (11/12/2026 23:14 UTC: 4.167B Team + 2.708B Existing Investors), Datawallet, Tokentoria"
+  - date: 2027-01-11
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+  - date: 2027-02-10
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+  - date: 2027-03-13
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+  - date: 2027-04-12
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+  - date: 2027-05-13
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+  - date: 2027-06-12
+    amount: 6875000000
+    recipients: ["Team", "Existing Investors"]
+    source: "DefiLlama emissions (pump), parcela mensal de 4.167B Team + 2.708B Existing Investors; dia pelo modelo do DefiLlama (intervalo de 1/12 de ano), a confirmar; conferido em 04/12/2026"
+manual_events:
+  # Correção 02/12/2026: os US$436,5M em USDC para a Kraken são de out-nov/2025 (Lookonchain, 24/11/2025), não de 2026.
+  - date: 2025-11-24
+    kind: non_sale_transfer
+    amount_usd: 436500000
+    text: "USDC sent to Kraken from Oct 15, 2025, per Lookonchain. Team says it is treasury management."
+    source: "Lookonchain; resposta do cofundador Sapijiju"
+  - date: 2026-01-13
+    kind: non_sale_transfer
+    amount_usd: 148000000
+    text: "$148M in USDC and USDT sent to Kraken on Jan 13, per EmberCN. Over $750M since Nov 2025."
+    source: "EmberCN via crypto.news"
+has_buyback: true
+buybacks:
+  - month: "2026-10"
+    usd: 29000000
+    source: "DefiLlama, TokenPost"
+  - month: "2026-11"
+    usd: 16700000
+    source: "DefiLlama, TokenPost"
+notes: "Unlocks mensais até 2029 (TokenPost). Cadastrados dez/2026 a jun/2027 (DefiLlama). Recompra conferida em 04/12/2026 no DefiLlama (holders revenue): out US$29.0M, nov US$16.7M."

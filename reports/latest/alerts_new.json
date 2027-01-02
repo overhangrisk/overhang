@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2027-01-02:XDC:level:unlocks:LOW",
+    "date": "2027-01-02",
+    "symbol": "XDC",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "XDC · Unlocks and vesting: MEDIUM → LOW. 0.0%. Of circulating: 0 XDC unlock in the next 30 days to recipients not listed."
+  }
+]

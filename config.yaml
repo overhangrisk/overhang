@@ -1,0 +1,9 @@
+# Signal parameters (see overhangrisk.com/method). The fixed methodology thresholds live in the code;
+# this file only sets what counts as "large", which the methodology leaves open.
+thresholds:
+  large_transfer_pct_of_circulating: 0.5   # a "large" transfer or deposit = 0.5% of circulating supply
+  large_holdings_pct_of_circulating: 10    # "large" team holdings = 10% of circulating supply
+
+# Methodology v2, phase 2: when true, the beta v2 metrics are added to board.json and token pages,
+# without changing the rating. Keep false until the maintainer approves.
+v2_public: false

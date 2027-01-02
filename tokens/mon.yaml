@@ -1,0 +1,18 @@
+symbol: MON
+name: Monad
+chain: monad
+coingecko_id: monad
+defillama_slug: monad
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks pelo DefiLlama (Team, Category Labs Treasury, Investors). Empréstimos: nenhum empréstimo da Category
+  Labs ou da Monad Foundation com MON como garantia encontrado (busca em 02/12/2026). Recompras: Category Labs autorizou
+  até US$80M até o fim de 2026 (TechFlow, 30/04/2026) e a Foundation fez um programa de US$60M de MON travado (Crypto
+  Times, ago/2026); sem dados mensais de execução, o sinal fica n/a. Carteira do time: nenhuma carteira da Category
+  Labs ou da Foundation com atribuição pública encontrada; MON é token nativo da rede Monad, que o robô ainda não
+  lê. Tesouraria fica n/a.'
+unreviewed:
+- stable_buyback

@@ -1,0 +1,20 @@
+symbol: STABLE
+name: Stable
+chain: stable
+coingecko_id: stable-2
+defillama_slug: stable
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: 'Unlocks: o whitepaper v2.0 colocou time, investidores e parte do ecossistema num Universal Lock que só começa
+  a liberar em 08/12/2027; o dataset do DefiLlama ainda mostra o cronograma antigo (início em dez/2026), por isso
+  o calendário manual tem prioridade. Empréstimos: nenhum encontrado (busca em 02/12/2026). Stablecoin: a rede usa
+  USDT da Tether, não uma stablecoin do emissor; recompras: nenhum programa encontrado. Carteira do time: o DefiLlama
+  aponta que a Stable não publicou o contrato do Universal Lock, então não há carteira verificável; STABLE vive
+  na rede própria da Stable. Tesouraria fica n/a.'
+unreviewed: []
+no_unlocks_until: '2027-12-08'
+no_unlocks_source: 'Stable whitepaper v2.0 (14/08/2026): Universal Lock de 82B STABLE, liberação a partir de 08/12/2027
+  (MEXC News, KuCoin)'

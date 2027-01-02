@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#000}
+#card{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#E8EDF5;
+ background:linear-gradient(160deg,#050810 0%,#0A1426 100%);padding:64px 64px 0}
+canvas{position:absolute;left:0;top:0;opacity:.5}
+.rel{position:relative}
+.kicker{font-size:26px;letter-spacing:5px;text-transform:uppercase;color:#93A0B5;font-weight:700}
+.head{display:flex;align-items:flex-end;justify-content:space-between;margin-top:10px}
+h1{font-size:110px;line-height:1;margin:0;font-weight:800;letter-spacing:-3px}
+.overallpill{font-size:44px;font-weight:800;padding:14px 30px;border-radius:999px;letter-spacing:2px}
+.sub{font-size:26px;color:#8B97AB;margin-top:10px}
+.lead{margin-top:26px;font-size:34px;line-height:1.3;font-weight:600;color:#fff}
+.rows{margin-top:30px;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;align-items:center;gap:30px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:24px 28px;height:178px}
+.row .num{width:340px;flex:none;font-size:62px;font-weight:800;letter-spacing:-1.5px;line-height:1}
+.row .right{flex:1}
+.row .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.row .name{font-size:28px;font-weight:700;color:#C9D2E0}
+.pill{font-size:22px;font-weight:800;letter-spacing:1.5px;padding:7px 16px;border-radius:999px}
+.row .txt{font-size:29px;line-height:1.3;color:#E8EDF5}
+.HIGH{background:rgba(255,92,122,.18);color:#FF5C7A}
+.MEDIUM{background:rgba(245,177,61,.18);color:#F5B13D}
+.LOW{background:rgba(46,230,197,.15);color:#2EE6C5}
+.UNKNOWN{background:rgba(255,255,255,.1);color:#93A0B5}
+.foot{position:absolute;left:64px;right:64px;bottom:44px;display:flex;justify-content:space-between;align-items:flex-end}
+.foot .src{font-size:23px;color:#8B97AB;line-height:1.4;max-width:740px}
+.foot b{color:#E8EDF5;font-size:26px;letter-spacing:2px}
+.overallpill.HIGH{background:#FF5C7A;color:#07101F}.overallpill.MEDIUM{background:#F5B13D;color:#07101F}.overallpill.LOW{background:#2EE6C5;color:#07101F}.overallpill.UNKNOWN{background:#3B4A63;color:#E8EDF5}
+.overallpill{font-size:50px;padding:16px 34px}
+#stripe{position:absolute;left:0;top:0;bottom:0;width:12px}
+#stripe.HIGH{background:#FF5C7A}#stripe.MEDIUM{background:#F5B13D}#stripe.LOW{background:#2EE6C5}#stripe.UNKNOWN{background:#3B4A63}
+.num.cHIGH{color:#FF5C7A}.num.cMEDIUM{color:#F5B13D}.num.cLOW,.num.cUNKNOWN{color:#E8EDF5}.num.muted{color:#6F7C92}
+</style></head>
+<body><div id="card"><canvas id="c" width="1080" height="1350"></canvas><div id="stripe"></div>
+<div class="rel">
+ <div class="kicker">Issuer Risk Card <span id="no"></span></div>
+ <div class="head"><h1 id="tk"></h1><div class="overallpill" id="ov"></div></div>
+ <div class="sub" id="sub"></div>
+ <div class="lead" id="lead"></div>
+ <div class="rows" id="rows"></div>
+</div>
+<div class="foot"><div class="src" id="src"></div><div><b>@OVERHANGRISK</b></div></div>
+</div>
+<script>
+const d=window.__CARD__;
+no.textContent=d.no;tk.textContent=d.tk;ov.textContent=d.ov;ov.className='overallpill '+d.ov;stripe.className=d.ov;sub.textContent=d.sub;lead.innerHTML=d.lead.replace(/((?:Dec|Nov|Oct|Sep) \d+(?:–\d+)?)/g,'<span style="white-space:nowrap">$1</span>');src.innerHTML=d.src;
+rows.innerHTML=d.rows.map(r=>`<div class="row"><div class="num ${r[0]==='None'?'muted':'c'+r[2]}">${r[0]}</div><div class="right"><div class="top"><div class="name">${r[1]}</div><div class="pill ${r[2]}">${r[2]}</div></div><div class="txt">${r[3].replace(/((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+(?:–\d+)?)/g,'<span style="white-space:nowrap">$1</span>')}</div></div></div>`).join('');
+const c=document.getElementById('c'),x=c.getContext('2d');let s=5;const rr=()=>(s=(s*16807)%2147483647,(s-1)/2147483646);
+for(let i=0;i<36;i++){const y0=rr()*1350,amp=20+rr()*60,f=.002+rr()*.004,ph=rr()*6.28;
+ x.strokeStyle='rgba(46,230,197,'+(.04+rr()*.1)+')';x.lineWidth=.6+rr()*1.4;x.beginPath();
+ for(let px=0;px<=1080;px+=6){const py=y0+Math.sin(px*f+ph)*amp;px?x.lineTo(px,py):x.moveTo(px,py);}x.stroke();}
+</script></body></html>

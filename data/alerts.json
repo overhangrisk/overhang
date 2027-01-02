@@ -1,0 +1,196 @@
+[
+  {
+    "id": "2027-01-02:XDC:level:unlocks:LOW",
+    "date": "2027-01-02",
+    "symbol": "XDC",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "XDC · Unlocks and vesting: MEDIUM → LOW. 0.0%. Of circulating: 0 XDC unlock in the next 30 days to recipients not listed."
+  },
+  {
+    "id": "2027-01-01:WLFI:level:overall:MEDIUM",
+    "date": "2027-01-01",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Overall rating",
+    "from": "LOW",
+    "to": "MEDIUM",
+    "direction": "up",
+    "message": "WLFI · Overall rating: LOW → MEDIUM."
+  },
+  {
+    "id": "2027-01-01:WLFI:level:stable_buyback:MEDIUM",
+    "date": "2027-01-01",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Stablecoin and buybacks",
+    "from": "LOW",
+    "to": "MEDIUM",
+    "direction": "up",
+    "message": "WLFI · Stablecoin and buybacks: LOW → MEDIUM. $1.00. Near $1. Supply down 18% in 30 days."
+  },
+  {
+    "id": "2026-12-30:WLFI:level:overall:LOW",
+    "date": "2026-12-30",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Overall rating",
+    "from": "HIGH",
+    "to": "LOW",
+    "direction": "down",
+    "message": "WLFI · Overall rating: HIGH → LOW."
+  },
+  {
+    "id": "2026-12-30:WLFI:level:loans:LOW",
+    "date": "2026-12-30",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Loans backed by WLFI",
+    "from": "HIGH",
+    "to": "LOW",
+    "direction": "down",
+    "message": "WLFI · Loans backed by WLFI: HIGH → LOW. None. No WLFI-backed loans by the issuer found in public sources."
+  },
+  {
+    "id": "2026-12-29:WLFI:level:treasury:LOW",
+    "date": "2026-12-29",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Treasury and team wallets",
+    "from": "HIGH",
+    "to": "LOW",
+    "direction": "down",
+    "message": "WLFI · Treasury and team wallets: HIGH → LOW. 17.6B. No notable moves from tracked team wallets in 30 days."
+  },
+  {
+    "id": "2026-12-29:WLFI:level:stable_buyback:LOW",
+    "date": "2026-12-29",
+    "symbol": "WLFI",
+    "kind": "rating_change",
+    "signal": "Stablecoin and buybacks",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "WLFI · Stablecoin and buybacks: MEDIUM → LOW. $1.00. Near $1 now. Supply history building."
+  },
+  {
+    "id": "2026-12-28:WLD:level:treasury:MEDIUM",
+    "date": "2026-12-28",
+    "symbol": "WLD",
+    "kind": "rating_change",
+    "signal": "Treasury and team wallets",
+    "from": "LOW",
+    "to": "MEDIUM",
+    "direction": "up",
+    "message": "WLD · Treasury and team wallets: LOW → MEDIUM. 150M. WLD left tracked team wallets in 30 days. Destination and sale not confirmed. Coverage is partial: 1 tracked wallet."
+  },
+  {
+    "id": "2026-12-27:ZRO:level:unlocks:MEDIUM",
+    "date": "2026-12-27",
+    "symbol": "ZRO",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "LOW",
+    "to": "MEDIUM",
+    "direction": "up",
+    "message": "ZRO · Unlocks and vesting: LOW → MEDIUM. 3.6%. Of circulating: 23.6M ZRO unlock in the next 30 days to Core Contributors, Strategic Partners. Vesting runs to 2027."
+  },
+  {
+    "id": "2026-12-25:ZRO:level:unlocks:LOW",
+    "date": "2026-12-25",
+    "symbol": "ZRO",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "ZRO · Unlocks and vesting: MEDIUM → LOW. None. No team or investor unlocks in the next 12 months."
+  },
+  {
+    "id": "2026-12-19:ONDO:level:unlocks:HIGH",
+    "date": "2026-12-19",
+    "symbol": "ONDO",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "LOW",
+    "to": "HIGH",
+    "direction": "up",
+    "message": "ONDO · Unlocks and vesting: LOW → HIGH. 18.9%. Of circulating: 918M ONDO unlock in the next 30 days to Private Sales, Protocol Development."
+  },
+  {
+    "id": "2026-12-12:PUMP:level:unlocks:MEDIUM",
+    "date": "2026-12-12",
+    "symbol": "PUMP",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "LOW",
+    "to": "MEDIUM",
+    "direction": "up",
+    "message": "PUMP · Unlocks and vesting: LOW → MEDIUM. 2.0%. Of circulating: 6.88B PUMP unlock in the next 30 days to Existing Investors, Team."
+  },
+  {
+    "id": "2026-12-11:GRASS:level:unlocks:LOW",
+    "date": "2026-12-11",
+    "symbol": "GRASS",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "GRASS · Unlocks and vesting: MEDIUM → LOW. None. No team or investor unlocks in the next 12 months."
+  },
+  {
+    "id": "2026-12-11:PUMP:level:unlocks:LOW",
+    "date": "2026-12-11",
+    "symbol": "PUMP",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "MEDIUM",
+    "to": "LOW",
+    "direction": "down",
+    "message": "PUMP · Unlocks and vesting: MEDIUM → LOW. 0.0%. Of circulating: 0 PUMP unlock in the next 30 days to recipients not listed."
+  },
+  {
+    "id": "2026-12-10:WET:level:overall:MEDIUM",
+    "date": "2026-12-10",
+    "symbol": "WET",
+    "kind": "rating_change",
+    "signal": "Overall rating",
+    "from": "HIGH",
+    "to": "MEDIUM",
+    "direction": "down",
+    "message": "WET · Overall rating: HIGH → MEDIUM."
+  },
+  {
+    "id": "2026-12-10:WET:level:unlocks:LOW",
+    "date": "2026-12-10",
+    "symbol": "WET",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "HIGH",
+    "to": "LOW",
+    "direction": "down",
+    "message": "WET · Unlocks and vesting: HIGH → LOW. 0.0%. Of circulating: 0 WET unlock in the next 30 days to recipients not listed."
+  },
+  {
+    "id": "2026-12-07:ZRO:level:unlocks:MEDIUM",
+    "date": "2026-12-07",
+    "symbol": "ZRO",
+    "kind": "rating_change",
+    "signal": "Unlocks and vesting",
+    "from": "HIGH",
+    "to": "MEDIUM",
+    "direction": "down",
+    "message": "ZRO · Unlocks and vesting: HIGH → MEDIUM. 3.6%. Of circulating: 23.6M ZRO unlock in the next 30 days to Core Contributors, Strategic Partners. Vesting runs to 2027."
+  },
+  {
+    "id": "2026-12-04:WLFI:loan_gap",
+    "date": "2026-12-04",
+    "symbol": "WLFI",
+    "kind": "loan_near_liquidation",
+    "message": "WLFI · Price is 22% above the reported liquidation level (~$0.0086) of a WLFI-backed loan. Still owed by AI Financial, chaired by WLF's CEO. Not liquidated Nov 28–29. Source: Citation Needed (Molly White), The Block."
+  }
+]

@@ -1,0 +1,32 @@
+name: weekly-unlock-watch
+on:
+  schedule:
+    - cron: "0 10 * * 1"     # toda segunda, 10:00 UTC (07:00 em Brasília)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Unlock Watch da semana
+        run: python -m overhang unlock-watch --week "$(date -u +%F)"
+      - name: Guardar no repositório (reports/unlock_watch_latest)
+        run: |
+          rm -rf reports/unlock_watch_latest && mkdir -p reports && cp -r "out/$(date -u +%F)" reports/unlock_watch_latest
+          git config user.name "overhang-bot"
+          git config user.email "contact@overhangrisk.com"
+          git add reports/unlock_watch_latest
+          git diff --cached --quiet || git commit -m "unlock watch $(date -u +%F)"
+          git pull --rebase -q && git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unlock-watch-${{ github.run_id }}
+          path: out/
+          retention-days: 30

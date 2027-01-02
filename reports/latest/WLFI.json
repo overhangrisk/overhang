@@ -1,0 +1,174 @@
+{
+  "card": {
+    "symbol": "WLFI",
+    "name": "World Liberty Financial",
+    "as_of": "2027-01-02",
+    "overall": "MEDIUM",
+    "lead": "WLF repaid its own WLFI-backed debt. The risk moved to a related company.",
+    "signals": [
+      {
+        "key": "stable_buyback",
+        "name": "Stablecoin and buybacks",
+        "level": "MEDIUM",
+        "headline": "$1.00",
+        "text": "Near $1. Supply down 15% in 30 days.",
+        "inputs": {
+          "supply_drop_pct": 15.386738
+        },
+        "sources": [
+          "DefiLlama price"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "loans",
+        "name": "Loans backed by WLFI",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No WLFI-backed loans by the issuer found in public sources.",
+        "inputs": {},
+        "sources": [
+          "public sources"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "treasury",
+        "name": "Treasury and team wallets",
+        "level": "LOW",
+        "headline": "17.6B",
+        "text": "No notable moves from tracked team wallets in 30 days.",
+        "inputs": {},
+        "sources": [
+          "onchain",
+          "Etherscan"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      },
+      {
+        "key": "unlocks",
+        "name": "Unlocks and vesting",
+        "level": "LOW",
+        "headline": "None",
+        "text": "No scheduled unlocks in the next 12 months.",
+        "inputs": {},
+        "sources": [
+          "WLF docs: opt-in vesting with a 2-year cliff (ficha #1)"
+        ],
+        "estimate": false,
+        "needs_review": false,
+        "review_notes": []
+      }
+    ],
+    "sources_line": "Sources: DefiLlama, Etherscan, WLF docs, CoinGecko.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice.",
+    "needs_review": true,
+    "review_notes": [
+      "frase de abertura escrita \u00e0 m\u00e3o no YAML: conferir se ainda bate com os n\u00fameros de hoje"
+    ]
+  },
+  "raw": {
+    "symbol": "WLFI",
+    "as_of": "2027-01-02",
+    "price": {
+      "value": 0.0062264880299999995,
+      "source": "DefiLlama",
+      "source_url": "https://coins.llama.fi/prices/current/coingecko:world-liberty-financial",
+      "fetched_at": "2027-01-02T11:20:28.602258Z",
+      "estimate": false,
+      "note": null
+    },
+    "circulating": {
+      "value": 26664278867.0,
+      "source": "CoinGecko",
+      "source_url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+      "fetched_at": "2027-01-02T11:20:29.001595Z",
+      "estimate": false,
+      "note": null
+    },
+    "wallets": {
+      "holdings_now": 17638158289.412376,
+      "holdings_30d_ago": 17629158289.412376,
+      "holdings_30d_ago_source": "snapshot",
+      "exchange_outflow_30d": 0.0,
+      "errors": []
+    },
+    "lending": {
+      "positions": [],
+      "error": null
+    },
+    "stablecoin": {
+      "price": 0.9990297096,
+      "supply_now": 1968799362.9601257,
+      "supply_30d_ago": 2326821260.3537054
+    },
+    "unlocks": {
+      "amount": 0,
+      "items": [],
+      "sources": [
+        "WLF docs: opt-in vesting with a 2-year cliff (ficha #1)"
+      ],
+      "recurring": false,
+      "schedule_end": null,
+      "any_in_12m": false,
+      "configured": true
+    },
+    "v2": {
+      "symbol": "WLFI",
+      "as_of": "2027-01-02",
+      "price": 0.0062264880299999995,
+      "circulating": 26664278867.0,
+      "volume_avg_usd_30d": 29329280.031111777,
+      "volume_days": 30,
+      "volume_note": null,
+      "insider_tokens_30d": 0.0,
+      "insider_tokens_30d_incl_mixed": 0.0,
+      "notes": [],
+      "days_to_absorb": 0.0,
+      "days_to_absorb_incl_mixed": 0.0,
+      "gross_issuance_tokens_30d": 0,
+      "gross_basis": "same items as the unlocks signal",
+      "buyback_tokens_30d": 0.0,
+      "net_issuance_pct": 0.0
+    }
+  },
+  "payload": {
+    "no": "#1",
+    "tk": "WLFI",
+    "ov": "MEDIUM",
+    "sub": "World Liberty Financial, public data and reporting as of Jan 2, 2027",
+    "lead": "WLF repaid its own WLFI-backed debt. The risk moved to a related company.",
+    "rows": [
+      [
+        "$1.00",
+        "Stablecoin and buybacks",
+        "MEDIUM",
+        "Near $1. Supply down 15% in 30 days."
+      ],
+      [
+        "None",
+        "Loans backed by WLFI",
+        "LOW",
+        "No WLFI-backed loans by the issuer found in public sources."
+      ],
+      [
+        "17.6B",
+        "Treasury and team wallets",
+        "LOW",
+        "No notable moves from tracked team wallets in 30 days."
+      ],
+      [
+        "None",
+        "Unlocks and vesting",
+        "LOW",
+        "No scheduled unlocks in the next 12 months."
+      ]
+    ],
+    "src": "Sources: DefiLlama, Etherscan, WLF docs, CoinGecko.<br>Scale: HIGH, MEDIUM, LOW. Not financial advice."
+  }
+}

@@ -1,0 +1,17 @@
+symbol: APT
+name: Aptos
+chain: aptos
+coingecko_id: aptos
+unlock_day: 12
+unlock_day_source: 'Aptos: liberação mensal no dia 12 desde 12/10/2023; vesting de insiders terminou em 12/10/2026, restam Community e Foundation, 4,54M APT/mês (Token Terminal, CoinStats); conferido em 03/12/2026'
+defillama_slug: aptos
+unreviewed:
+- loans
+- stable_buyback
+team_wallets: []
+exchange_addresses: []
+unlock_events: []
+manual_events: []
+has_buyback: false
+notes: Só unlocks por enquanto (dataset de emissões do DefiLlama, adicionado em 02/12/2026 para o calendário). Não
+  conferido com os documentos do projeto; carteiras, empréstimos e stablecoin/recompras ainda não pesquisados.
